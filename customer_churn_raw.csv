@@ -1,0 +1,2026 @@
+customer_id,gender,tenure_months,contract,internet_service,monthly_charges,total_charges,churn
+C00001,Female,3,One year,DSL,45.58,136.74,No
+C00002,Female,29,Month-to-month,DSL,47.95,1390.55,No
+C00003,Male,20,Month-to-month,DSL,46.22,924.4,Yes
+C00004,Female,33,Month-to-month,No,27.73,915.09,No
+C00005,Female,5,One year,DSL,79.41,397.05,No
+C00006,Male,47,Month-to-month,Fiber optic,96.81,4550.07,Yes
+C00007,Female,71,Month-to-month,Fiber optic,82.97,5890.87,No
+C00008,Female,72,Month-to-month,No,21.96,1581.12,No
+C00009,Female,68,One year,Fiber optic,93.38,6349.84,No
+C00010,Female,14,Month-to-month,Fiber optic,76.4,1069.6,Yes
+C00011,Female,1,Two year,DSL,75.39,75.39,No
+C00012,Male,33,Month-to-month,No,19.06,628.98,No
+C00013,Female,69,One year,No,23.99,1655.31,No
+C00014,Male,39,Two year,Fiber optic,79.63,3105.57,No
+C00015,Male,70,Month-to-month,Fiber optic,91.11,6377.7,No
+C00016,Male,47,Month-to-month,Fiber optic,90.7,4262.9,Yes
+C00017,Male,7,Month-to-month,Fiber optic,106.22,743.54,Yes
+C00018,Female,60,One year,Fiber optic,88.92,5335.2,No
+C00019,Male,12,One year,Fiber optic,99.13,1189.56,No
+C00020,Male,31,Month-to-month,No,26.56,823.36,Yes
+C00021,Female,30,Two year,Fiber optic,89.43,2682.9,Yes
+C00022,Male,58,Two year,Fiber optic,97.86,5675.88,No
+C00023,Male,69,Two year,Fiber optic,82.54,5695.26,No
+C00024,Male,23,Month-to-month,Fiber optic,72.72,1672.56,No
+C00025,Female,72,Month-to-month,DSL,48.17,3468.24,Yes
+C00026,Male,9,Two year,Fiber optic,94.85,853.65,No
+C00027,Male,31,Two year,Fiber optic,76.31,2365.61,No
+C00028,Male,13,One year,No,19.07,247.91,No
+C00029,male ,33,Month-to-month,DSL,76.33,2518.89,No
+C00030,Male,33,One year,Fiber optic,87.67,2893.11,Yes
+C00031,Female,70,Two year,Fiber optic,75.1,5257.0,No
+C00032,Male,13,Month-to-month,Fiber optic,92.4,1201.2,No
+C00033,Male,22,Two year,No,21.32,469.04,No
+C00034,Male,13,Two year,Fiber optic,71.55,930.15,No
+C00035,Female,51,One year,Fiber optic,104.57,5333.07,No
+C00036,Female,33,Month-to-month,Fiber optic,108.5,3580.5,Yes
+C00037,Male,14,Two year,Fiber optic,93.06,1302.84,Yes
+C00038,Female,42,Month-to-month,DSL,44.99,1889.58,No
+C00039,Female,16,Month-to-month,Fiber optic,96.6,1545.6,Yes
+C00040,Female,36,Month-to-month,Fiber optic,101.43,3651.48,Yes
+C00041,Male,21,Two year,DSL,66.55,1397.55,No
+C00042,Male,25,Month-to-month,Fiber optic,71.85,1796.25,No
+C00043,Female,51,Month-to-month,Fiber optic,96.24,4908.24,No
+C00044,Female,66,Two year,DSL,76.7,5062.2,No
+C00045,Male,64,Two year,Fiber optic,106.27,6801.28,No
+C00046,Male,66,Month-to-month,DSL,57.59,3800.94,Yes
+C00047,Female,19,Month-to-month,DSL,56.3,1069.7,No
+C00048,Female,2,One year,No,18.06,36.12,No
+C00049,Male,28,One year,DSL,59.43,1664.04,No
+C00050,Female,68,Two year,Fiber optic,85.76,5831.68,No
+C00051,Female,41,Month-to-month,Fiber optic,83.07,3405.87,No
+C00052,Male,69,Month-to-month,Fiber optic,108.08,7457.52,No
+C00053,Female,2,Month-to-month,DSL,58.94,117.88,No
+C00054,Female,14,Month-to-month,DSL,52.44,734.16,No
+C00055,Male,9,One year,DSL,49.71,447.39,No
+C00056,Female,5,One year,Fiber optic,87.14,435.7,No
+C00057,Female,58,Two year,DSL,69.35,4022.3,No
+C00058,Female,34,Two year,Fiber optic,79.82,2713.88,No
+C00059,Female,41,Month-to-month,Fiber optic,78.48,3217.68,No
+C00060,Female,24,Month-to-month,Fiber optic,98.8,2371.2,No
+C00061,Female,37,Month-to-month,Fiber optic,97.67,3613.79,No
+C00062,Male,45,One year,DSL,50.06,2252.7,No
+C00063,Male,35,One year,DSL,60.99,2134.65,No
+C00064,Female,68,Month-to-month,Fiber optic,71.82,4883.76,No
+C00065,Male,36,Month-to-month,DSL,47.37,1705.32,No
+C00066,Female,6,Month-to-month,Fiber optic,102.45,614.7,Yes
+C00067,Male,28,Two year,DSL,76.34,2137.52,No
+C00068,Female,26,One year,DSL,43.25,1124.5,No
+C00069,Female,37,One year,Fiber optic,81.52,3016.24,Yes
+C00070,Male,25,One year,Fiber optic,91.78,2294.5,No
+C00071,Female,72,One year,No,21.04,1514.88,No
+C00072,Male,55,One year,DSL,41.03,2256.65,No
+C00073,Female,34,One year,DSL,47.01,1598.34,No
+C00074,Female,11,Month-to-month,DSL,52.84,581.24,Yes
+C00075,Male,70,Two year,Fiber optic,73.52,5146.4,No
+C00076,Female,52,Month-to-month,Fiber optic,90.74,4718.48,Yes
+C00077,Female,56,Two year,No,24.3,1360.8,No
+C00078,Female,11,One year,Fiber optic,103.66,1140.26,No
+C00079,Male,61,Month-to-month,No,21.84,1332.24,No
+C00080,Female,53,Month-to-month,Fiber optic,101.51,5380.03,No
+C00081,Male,61,Month-to-month,Fiber optic,92.08,5616.88,Yes
+C00082,Male,52,Month-to-month,Fiber optic,99.79,5189.08,Yes
+C00083,Male,64,Month-to-month,No,26.45,1692.8,Yes
+C00084,Female,19,Month-to-month,Fiber optic,101.26,1923.94,Yes
+C00085,Male,48,Two year,No,22.88,1098.24,No
+C00086,Female,29,Two year,DSL,43.94,1274.26,No
+C00087,Male,7,Month-to-month,Fiber optic,84.99,594.93,Yes
+C00088,Female,48,One year,DSL,76.51,3672.48,No
+C00089,Female,59,Two year,No,22.42,1322.78,No
+C00090,female ,38,Month-to-month,Fiber optic,85.39,3244.82,No
+C00091,Female,50,Two year,Fiber optic,92.64,4632.0,Yes
+C00092,Male,29,Two year,DSL,65.46,1898.34,No
+C00093,Female,5,Two year,Fiber optic,87.63,438.15,Yes
+C00094,Female,69,Month-to-month,No,20.73,1430.37,Yes
+C00095,Female,43,Month-to-month,No,25.54,1098.22,Yes
+C00096,Female,46,Two year,Fiber optic,85.78,3945.88,No
+C00097,Male,47,Two year,Fiber optic,79.35,3729.45,No
+C00098,Female,59,One year,No,19.4,1144.6,No
+C00099,Male,68,Month-to-month,Fiber optic,88.15,5994.2,No
+C00100,Male,62,One year,DSL,51.19,3173.78,No
+C00101,Female,47,Month-to-month,DSL,54.35,2554.45,Yes
+C00102,Male,2,Month-to-month,Fiber optic,83.34,166.68,Yes
+C00103,Male,29,Two year,Fiber optic,75.9,2201.1,No
+C00104,Male,14,Two year,DSL,40.59,568.26,No
+C00105,Male,53,Month-to-month,DSL,59.05,3129.65,No
+C00106,Male,66,Month-to-month,Fiber optic,95.73,6318.18,No
+C00107,Female,9,Two year,No,19.26,173.34,No
+C00108,Male,37,One year,DSL,43.97,1626.89,No
+C00109,Female,52,Two year,Fiber optic,88.14,4583.28,No
+C00110,Male,60,One year,Fiber optic,103.27,6196.2,No
+C00111,Male,42,One year,DSL,74.94,3147.48,No
+C00112,Female,45,One year,Fiber optic,90.3,4063.5,No
+C00113,Male,28,Month-to-month,No,26.18,733.04,No
+C00114,Male,34,One year,Fiber optic,80.93,2751.62,No
+C00115,Male,18,Month-to-month,DSL,43.67,786.06,No
+C00116,Female,72,One year,DSL,46.22,3327.84,Yes
+C00117,Female,56,Month-to-month,Fiber optic,78.62,4402.72,Yes
+C00118,Female,28,Month-to-month,Fiber optic,93.97,2631.16,Yes
+C00119,Female,63,Month-to-month,DSL,55.21,3478.23,No
+C00120,Female,5,Two year,Fiber optic,88.39,441.95,No
+C00121,Male,41,Month-to-month,Fiber optic,107.9,4423.9,Yes
+C00122,Male,67,One year,Fiber optic,104.82,7022.94,No
+C00123,Male,44,Month-to-month,Fiber optic,108.33,4766.52,Yes
+C00124,Female,9,One year,Fiber optic,100.91,908.19,No
+C00125,Male,19,One year,Fiber optic,88.76,1686.44,No
+C00126,Female,7,Month-to-month,Fiber optic,81.48,570.36,Yes
+C00127,Male,5,One year,Fiber optic,102.39,511.95,No
+C00128,Male,43,Two year,No,18.39,790.77,No
+C00129,Male,49,Two year,Fiber optic,83.53,4092.97,No
+C00130,Male,32,Month-to-month,DSL,76.25,2440.0,Yes
+C00131,Male,50,Month-to-month,Fiber optic,98.35,4917.5,No
+C00132,Female,67,Two year,Fiber optic,96.82,6486.94,No
+C00133,Male,28,Month-to-month,No,25.88,724.64,No
+C00134,Female,16,Two year,DSL,47.23,755.68,No
+C00135,Female,30,Month-to-month,No,25.84,775.2,Yes
+C00136,Male,56,Month-to-month,DSL,55.27,3095.12,No
+C00137,Male,61,Month-to-month,No,26.46,1614.06,No
+C00138,Female,18,Two year,No,26.17,471.06,No
+C00139,Female,30,Month-to-month,Fiber optic,73.26,2197.8,Yes
+C00140,male ,36,Month-to-month,No,25.59,921.24,No
+C00141,Male,19,Month-to-month,DSL,61.11,1161.09,Yes
+C00142,Male,58,One year,Fiber optic,103.47,6001.26,No
+C00143,Male,45,Month-to-month,Fiber optic,86.66,3899.7,No
+C00144,Male,49,Month-to-month,No,25.89,1268.61,Yes
+C00145,Female,42,One year,Fiber optic,84.09,3531.78,No
+C00146,Female,8,Two year,DSL,41.48,331.84,No
+C00147,Female,69,Month-to-month,DSL,65.88,4545.72,No
+C00148,Female,55,Two year,No,21.87,1202.85,No
+C00149,Female,34,Two year,No,24.02,816.68,No
+C00150,Female,37,Month-to-month,Fiber optic,94.1,3481.7,Yes
+C00151,Male,7,Month-to-month,Fiber optic,95.5,668.5,No
+C00152,Male,56,One year,Fiber optic,72.69,4070.64,No
+C00153,male ,47,Two year,Fiber optic,73.08,3434.76,No
+C00154,Female,66,Month-to-month,Fiber optic,92.47,6103.02,Yes
+C00155,Female,25,Two year,Fiber optic,104.11,2602.75,No
+C00156,Female,70,One year,DSL,74.05,5183.5,No
+C00157,Male,25,Month-to-month,DSL,59.76,1494.0,No
+C00158,Male,39,Month-to-month,Fiber optic,98.68,3848.52,Yes
+C00159,Male,57,One year,DSL,45.13,2572.41,No
+C00160,Female,7,Two year,No,19.62,137.34,No
+C00161,Male,70,Month-to-month,Fiber optic,95.0,6650.0,No
+C00162,Female,43,One year,No,18.28,786.04,Yes
+C00163,Male,53,One year,DSL,75.56,4004.68,No
+C00164,Male,38,One year,DSL,46.32,1760.16,No
+C00165,Female,44,One year,No,23.62,1039.28,No
+C00166,Female,6,Month-to-month,Fiber optic,85.37,512.22,No
+C00167,Female,24,One year,DSL,60.59,1454.16,No
+C00168,Female,27,Two year,DSL,51.25,1383.75,No
+C00169,Male,55,Two year,Fiber optic,80.58,4431.9,Yes
+C00170,Male,49,Month-to-month,DSL,51.19,2508.31,No
+C00171,Male,43,Two year,DSL,45.77,1968.11,No
+C00172,Female,60,Month-to-month,DSL,75.73,4543.8,No
+C00173,Male,38,One year,DSL,60.39,2294.82,No
+C00174,Male,53,One year,DSL,69.01,3657.53,Yes
+C00175,Male,21,One year,DSL,70.98,1490.58,No
+C00176,Male,53,Month-to-month,Fiber optic,97.62,5173.86,No
+C00177,Female,71,Month-to-month,Fiber optic,96.49,6850.79,Yes
+C00178,Female,33,One year,DSL,49.86,1645.38,No
+C00179,Female,62,One year,Fiber optic,83.95,5204.9,No
+C00180,Female,44,Month-to-month,No,20.88,918.72,No
+C00181,Male,27,One year,Fiber optic,91.54,2471.58,Yes
+C00182,male ,67,One year,Fiber optic,79.31,5313.77,No
+C00183,Female,20,One year,Fiber optic,107.4,2148.0,No
+C00184,Female,11,Month-to-month,DSL,69.55,765.05,Yes
+C00185,male ,4,Month-to-month,No,27.37,109.48,No
+C00186,Male,13,One year,No,24.41,317.33,No
+C00187,Female,24,Month-to-month,No,24.48,587.52,No
+C00188,Male,24,One year,Fiber optic,104.25,2502.0,No
+C00189,Male,41,Month-to-month,No,22.47,921.27,Yes
+C00190,Female,30,Month-to-month,Fiber optic,74.73,2241.9,No
+C00191,Female,37,One year,Fiber optic,78.83,2916.71,No
+C00192,Male,60,Month-to-month,DSL,73.02,4381.2,No
+C00193,Male,46,Month-to-month,Fiber optic,92.57,4258.22,No
+C00194,Female,56,Two year,Fiber optic,78.22,4380.32,No
+C00195,Male,72,Month-to-month,Fiber optic,88.5,6372.0,Yes
+C00196,Female,44,Month-to-month,DSL,42.41,1866.04,No
+C00197,Male,53,One year,Fiber optic,105.65,5599.45,No
+C00198,Female,22,Month-to-month,No,27.79,611.38,No
+C00199,Male,54,One year,DSL,49.9,2694.6,No
+C00200,Male,2,One year,Fiber optic,72.69,145.38,No
+C00201,Female,29,Month-to-month,DSL,71.04,2060.16,No
+C00202,Male,41,One year,Fiber optic,105.05,4307.05,No
+C00203,Female,63,Month-to-month,Fiber optic,83.78,5278.14,No
+C00204,Female,68,Month-to-month,DSL,52.03,3538.04,No
+C00205,Male,17,One year,Fiber optic,80.2,1363.4,No
+C00206,Female,5,Month-to-month,No,25.24,126.2,No
+C00207,Male,27,Two year,No,28.0,756.0,No
+C00208,Female,41,Month-to-month,DSL,61.35,2515.35,Yes
+C00209,male ,60,Two year,DSL,48.13,2887.8,No
+C00210,Female,53,One year,Fiber optic,77.85,4126.05,No
+C00211,Male,62,Two year,DSL,54.09,3353.58,No
+C00212,male ,9,Two year,No,22.12,199.08,No
+C00213,female ,47,Month-to-month,Fiber optic,95.51,4488.97,No
+C00214,Male,35,Month-to-month,DSL,60.09,2103.15,No
+C00215,Female,19,Month-to-month,Fiber optic,94.79,1801.01,No
+C00216,Female,28,Month-to-month,Fiber optic,103.12,2887.36,No
+C00217,Male,7,One year,DSL,43.31,303.17,No
+C00218,Female,29,Two year,Fiber optic,104.72,3036.88,Yes
+C00219,Female,4,One year,Fiber optic,104.02,416.08,Yes
+C00220,Male,72,Month-to-month,Fiber optic,103.39,7444.08,Yes
+C00221,Female,10,One year,DSL,42.15,421.5,No
+C00222,Female,34,Month-to-month,DSL,49.13,1670.42,No
+C00223,Female,31,One year,DSL,46.17,1431.27,No
+C00224,Female,39,Month-to-month,Fiber optic,100.45,3917.55,Yes
+C00225,Male,70,Month-to-month,Fiber optic,93.92,6574.4,Yes
+C00226,Male,31,One year,DSL,55.23,1712.13,No
+C00227,Male,38,Month-to-month,DSL,50.07,1902.66,No
+C00228,Female,0,Month-to-month,No,26.04,,Yes
+C00229,Female,17,Two year,Fiber optic,94.13,1600.21,No
+C00230,Male,62,One year,No,20.8,1289.6,No
+C00231,Male,70,Month-to-month,Fiber optic,99.09,6936.3,No
+C00232,Female,52,Two year,DSL,52.11,2709.72,No
+C00233,Female,61,Two year,DSL,76.94,4693.34,No
+C00234,Female,10,Two year,Fiber optic,79.93,799.3,No
+C00235,Male,55,Month-to-month,Fiber optic,73.94,4066.7,No
+C00236,Male,64,Month-to-month,Fiber optic,109.91,7034.24,No
+C00237,Male,26,Month-to-month,DSL,43.9,1141.4,No
+C00238,Male,43,Month-to-month,DSL,46.57,2002.51,Yes
+C00239,Male,59,Month-to-month,Fiber optic,86.2,5085.8,Yes
+C00240,Male,0,Month-to-month,DSL,70.09,,Yes
+C00241,Female,46,Month-to-month,Fiber optic,88.3,4061.8,No
+C00242,Male,44,One year,Fiber optic,88.31,3885.64,No
+C00243,Female,30,Month-to-month,Fiber optic,77.32,2319.6,Yes
+C00244,Female,68,Month-to-month,DSL,80.0,5440.0,No
+C00245,Female,45,One year,No,21.84,982.8,No
+C00246,Female,56,Month-to-month,DSL,41.23,2308.88,Yes
+C00247,Male,63,Month-to-month,DSL,44.57,2807.91,No
+C00248,Female,27,Month-to-month,No,25.51,688.77,Yes
+C00249,Female,11,Two year,Fiber optic,109.76,1207.36,No
+C00250,Female,54,One year,Fiber optic,75.57,4080.78,Yes
+C00251,Female,37,Month-to-month,Fiber optic,80.69,2985.53,No
+C00252,Female,16,Two year,DSL,45.85,733.6,No
+C00253,Female,34,One year,DSL,43.02,1462.68,No
+C00254,Female,58,Two year,No,25.74,1492.92,No
+C00255,Female,8,One year,DSL,78.73,629.84,No
+C00256,female ,72,One year,No,25.62,1844.64,Yes
+C00257,Female,20,Two year,Fiber optic,70.03,1400.6,No
+C00258,Female,35,Two year,Fiber optic,84.42,2954.7,No
+C00259,female ,54,One year,DSL,40.04,2162.16,No
+C00260,Male,15,One year,No,18.71,280.65,No
+C00261,Male,38,Month-to-month,Fiber optic,100.94,3835.72,No
+C00262,Male,44,Month-to-month,DSL,46.05,2026.2,No
+C00263,Male,15,Month-to-month,DSL,78.53,1177.95,Yes
+C00264,Male,36,One year,DSL,73.92,2661.12,No
+C00265,Male,6,Month-to-month,DSL,49.57,297.42,Yes
+C00266,Female,46,Two year,No,23.68,1089.28,No
+C00267,Female,2,One year,DSL,48.63,97.26,No
+C00268,Male,53,Month-to-month,Fiber optic,86.09,4562.77,Yes
+C00269,Female,19,Month-to-month,DSL,65.37,1242.03,No
+C00270,Male,7,Two year,Fiber optic,106.99,748.93,Yes
+C00271,Male,1,One year,Fiber optic,108.12,108.12,No
+C00272,Male,15,Two year,DSL,72.28,1084.2,No
+C00273,Male,7,Month-to-month,DSL,54.71,382.97,Yes
+C00274,Male,5,Month-to-month,No,21.64,108.2,No
+C00275,Male,53,Two year,Fiber optic,79.93,4236.29,No
+C00276,Female,22,Two year,Fiber optic,90.63,1993.86,No
+C00277,Female,1,One year,Fiber optic,81.66,81.66,Yes
+C00278,Male,69,One year,DSL,40.26,2777.94,No
+C00279,Male,48,Month-to-month,No,23.3,1118.4,Yes
+C00280,Male,35,Month-to-month,Fiber optic,106.85,3739.75,No
+C00281,Female,50,Month-to-month,Fiber optic,92.71,4635.5,Yes
+C00282,Male,41,Month-to-month,Fiber optic,80.88,3316.08,No
+C00283,Male,40,Month-to-month,Fiber optic,91.44,3657.6,Yes
+C00284,Male,38,Two year,No,26.36,1001.68,No
+C00285,Male,6,Month-to-month,DSL,79.63,477.78,Yes
+C00286,Male,17,Month-to-month,Fiber optic,72.47,1231.99,Yes
+C00287,Female,9,Month-to-month,Fiber optic,72.58,653.22,Yes
+C00288,Male,6,Two year,Fiber optic,92.96,557.76,Yes
+C00289,Female,35,Two year,Fiber optic,105.34,3686.9,No
+C00290,Male,11,Month-to-month,Fiber optic,75.49,830.39,Yes
+C00291,Male,45,Two year,DSL,53.76,2419.2,No
+C00292,Male,35,Month-to-month,Fiber optic,109.66,3838.1,No
+C00293,Female,68,Month-to-month,No,27.96,1901.28,Yes
+C00294,Female,22,Two year,Fiber optic,93.7,2061.4,No
+C00295,Male,72,One year,No,27.7,1994.4,No
+C00296,Male,28,Month-to-month,Fiber optic,89.12,2495.36,No
+C00297,Female,41,Two year,Fiber optic,75.91,3112.31,No
+C00298,Female,50,Month-to-month,DSL,52.9,2645.0,No
+C00299,Female,71,Month-to-month,DSL,71.48,5075.08,No
+C00300,Male,22,Month-to-month,DSL,77.95,1714.9,No
+C00301,Female,28,Month-to-month,DSL,59.85,1675.8,Yes
+C00302,Male,11,Two year,No,21.36,234.96,Yes
+C00303,Female,0,Two year,Fiber optic,87.53,,No
+C00304,Male,61,Month-to-month,DSL,70.33,4290.13,No
+C00305,Male,13,Month-to-month,Fiber optic,76.8,998.4,No
+C00306,Female,61,Two year,DSL,66.15,4035.15,No
+C00307,Female,70,Month-to-month,DSL,50.61,3542.7,Yes
+C00308,Female,54,Month-to-month,Fiber optic,102.96,5559.84,Yes
+C00309,Male,14,Month-to-month,Fiber optic,85.9,1202.6,Yes
+C00310,Male,23,Month-to-month,Fiber optic,80.53,1852.19,Yes
+C00311,Female,69,Month-to-month,Fiber optic,100.26,6917.94,Yes
+C00312,Male,38,Month-to-month,Fiber optic,106.11,4032.18,No
+C00313,Female,22,One year,No,19.93,438.46,Yes
+C00314,Female,18,Two year,No,27.14,488.52,No
+C00315,Female,66,Two year,DSL,71.46,4716.36,No
+C00316,Female,12,One year,No,20.86,250.32,No
+C00317,Female,60,One year,Fiber optic,81.02,4861.2,No
+C00318,Female,60,Month-to-month,No,26.17,1570.2,Yes
+C00319,Male,29,One year,Fiber optic,108.97,3160.13,No
+C00320,Female,52,Month-to-month,DSL,74.69,3883.88,No
+C00321,Female,67,Month-to-month,No,26.33,1764.11,No
+C00322,Female,25,Month-to-month,Fiber optic,102.94,2573.5,Yes
+C00323,female ,60,Month-to-month,DSL,46.54,2792.4,No
+C00324,Male,27,Month-to-month,No,20.69,558.63,No
+C00325,Female,22,Month-to-month,DSL,50.1,1102.2,Yes
+C00326,Male,44,Month-to-month,DSL,52.09,2291.96,No
+C00327,Female,47,One year,DSL,51.31,2411.57,No
+C00328,Male,33,Two year,DSL,66.06,2179.98,No
+C00329,Female,51,Two year,DSL,68.85,3511.35,No
+C00330,Female,24,One year,Fiber optic,98.53,2364.72,No
+C00331,Male,71,Two year,Fiber optic,73.9,5246.9,No
+C00332,Female,11,Two year,Fiber optic,78.93,868.23,No
+C00333,Female,6,Month-to-month,No,18.71,112.26,No
+C00334,Female,19,Month-to-month,Fiber optic,78.01,1482.19,No
+C00335,Male,10,Month-to-month,DSL,47.07,470.7,Yes
+C00336,Male,11,Month-to-month,Fiber optic,87.35,,Yes
+C00337,Female,41,Two year,DSL,40.72,1669.52,No
+C00338,Female,64,Month-to-month,DSL,72.95,4668.8,Yes
+C00339,female ,17,One year,Fiber optic,106.06,1803.02,No
+C00340,Female,16,Month-to-month,Fiber optic,70.88,1134.08,No
+C00341,Male,68,Month-to-month,DSL,41.92,2850.56,No
+C00342,Male,70,Month-to-month,Fiber optic,98.07,6864.9,Yes
+C00343,Female,17,Month-to-month,Fiber optic,105.94,1800.98,Yes
+C00344,Male,33,Month-to-month,No,22.1,729.3,Yes
+C00345,Male,30,Month-to-month,Fiber optic,96.87,2906.1,No
+C00346,Male,12,Month-to-month,No,27.77,333.24,Yes
+C00347,Male,46,Two year,No,18.95,871.7,No
+C00348,Male,45,Month-to-month,No,25.33,1139.85,No
+C00349,Male,34,Two year,No,22.22,755.48,No
+C00350,Female,20,Month-to-month,Fiber optic,106.45,2129.0,Yes
+C00351,Male,16,Two year,DSL,75.5,1208.0,No
+C00352,Female,72,One year,Fiber optic,108.23,7792.56,No
+C00353,Male,44,Month-to-month,DSL,45.95,2021.8,No
+C00354,Male,60,Month-to-month,No,22.92,1375.2,Yes
+C00355,Female,48,One year,Fiber optic,79.4,3811.2,No
+C00356,Female,2,Two year,Fiber optic,86.49,172.98,Yes
+C00357,Female,58,One year,No,20.23,1173.34,No
+C00358,Female,57,Month-to-month,Fiber optic,100.37,5721.09,No
+C00359,Male,13,Month-to-month,Fiber optic,76.57,995.41,No
+C00360,Male,50,Two year,Fiber optic,102.98,5149.0,No
+C00361,Female,64,Month-to-month,Fiber optic,89.95,5756.8,No
+C00362,Female,22,Two year,DSL,72.61,1597.42,No
+C00363,Female,31,Month-to-month,Fiber optic,108.54,3364.74,Yes
+C00364,Female,40,Month-to-month,DSL,65.3,2612.0,No
+C00365,Female,22,Month-to-month,DSL,52.9,1163.8,Yes
+C00366,Male,68,Two year,Fiber optic,103.89,7064.52,Yes
+C00367,Male,20,One year,No,18.62,372.4,No
+C00368,Female,71,Month-to-month,No,20.38,1446.98,No
+C00369,Female,48,Month-to-month,Fiber optic,108.27,5196.96,No
+C00370,Male,56,Two year,No,24.48,1370.88,No
+C00371,Male,37,Two year,Fiber optic,109.34,4045.58,No
+C00372,Female,16,One year,Fiber optic,103.84,1661.44,No
+C00373,Male,38,One year,DSL,54.32,2064.16,No
+C00374,Female,20,Two year,Fiber optic,91.48,1829.6,No
+C00375,Male,67,Two year,DSL,70.09,4696.03,No
+C00376,female ,31,One year,No,27.16,841.96,No
+C00377,Male,47,Month-to-month,DSL,59.47,2795.09,No
+C00378,Male,68,Month-to-month,DSL,48.43,3293.24,Yes
+C00379,Male,55,Two year,DSL,69.88,3843.4,No
+C00380,Female,32,Month-to-month,DSL,49.11,1571.52,No
+C00381,Male,15,Month-to-month,DSL,64.73,970.95,No
+C00382,Male,37,Month-to-month,DSL,43.46,1608.02,No
+C00383,Female,17,Month-to-month,DSL,73.98,1257.66,No
+C00384,Male,71,Month-to-month,Fiber optic,71.67,5088.57,No
+C00385,Female,44,Two year,Fiber optic,106.23,4674.12,No
+C00386,Female,72,Month-to-month,No,27.94,2011.68,No
+C00387,Male,25,Month-to-month,DSL,53.23,1330.75,No
+C00388,Female,57,Month-to-month,Fiber optic,96.38,5493.66,No
+C00389,Female,28,Month-to-month,DSL,51.07,1429.96,No
+C00390,Male,39,Month-to-month,DSL,65.82,2566.98,Yes
+C00391,Male,9,Two year,DSL,73.98,665.82,No
+C00392,Female,69,One year,No,19.49,1344.81,No
+C00393,Male,11,Month-to-month,Fiber optic,90.09,990.99,No
+C00394,Female,20,Month-to-month,Fiber optic,107.95,2159.0,No
+C00395,Female,29,One year,Fiber optic,84.78,2458.62,No
+C00396,Female,5,Two year,No,23.21,116.05,No
+C00397,Male,48,One year,DSL,66.13,3174.24,No
+C00398,Male,44,Month-to-month,DSL,64.17,2823.48,Yes
+C00399,Male,19,Month-to-month,Fiber optic,84.49,1605.31,Yes
+C00400,Male,26,Month-to-month,DSL,56.44,1467.44,Yes
+C00401,Male,18,Month-to-month,Fiber optic,80.33,1445.94,No
+C00402,Female,36,One year,No,22.71,817.56,No
+C00403,Male,23,Two year,DSL,46.71,1074.33,No
+C00404,Male,13,Month-to-month,Fiber optic,90.91,1181.83,No
+C00405,Male,4,One year,No,18.93,75.72,No
+C00406,Female,55,One year,DSL,41.74,2295.7,No
+C00407,Female,12,Two year,Fiber optic,80.18,962.16,Yes
+C00408,Female,0,Month-to-month,DSL,40.29,,No
+C00409,Female,54,Month-to-month,DSL,74.2,4006.8,No
+C00410,Female,71,Month-to-month,DSL,62.2,4416.2,Yes
+C00411,Female,15,Two year,DSL,67.97,1019.55,No
+C00412,Female,6,One year,Fiber optic,108.58,651.48,Yes
+C00413,Male,47,Month-to-month,Fiber optic,71.51,3360.97,No
+C00414,Male,63,Two year,Fiber optic,78.07,4918.41,No
+C00415,Female,46,One year,Fiber optic,70.01,3220.46,No
+C00416,Female,1,Month-to-month,DSL,43.61,43.61,No
+C00417,Male,28,Two year,DSL,77.19,2161.32,No
+C00418,Female,43,Month-to-month,No,26.76,1150.68,No
+C00419,Male,31,One year,DSL,58.35,1808.85,No
+C00420,Female,28,Month-to-month,DSL,52.63,,No
+C00421,Male,43,Month-to-month,Fiber optic,107.26,4612.18,No
+C00422,Male,30,Month-to-month,No,20.5,615.0,No
+C00423,Female,63,Month-to-month,DSL,61.66,3884.58,No
+C00424,Male,35,Two year,DSL,76.64,2682.4,No
+C00425,Female,69,Month-to-month,Fiber optic,83.89,5788.41,Yes
+C00426,Female,26,Month-to-month,Fiber optic,74.03,1924.78,Yes
+C00427,Female,46,One year,Fiber optic,86.96,4000.16,No
+C00428,Male,29,Month-to-month,No,23.55,682.95,No
+C00429,Female,53,Month-to-month,DSL,73.98,3920.94,No
+C00430,Female,6,Two year,Fiber optic,97.62,585.72,No
+C00431,Male,46,Month-to-month,DSL,50.31,2314.26,Yes
+C00432,Male,68,One year,Fiber optic,101.21,6882.28,No
+C00433,Male,18,Month-to-month,No,22.22,399.96,No
+C00434,Female,40,Month-to-month,Fiber optic,81.65,3266.0,Yes
+C00435,Male,57,Month-to-month,Fiber optic,77.36,4409.52,No
+C00436,Male,12,Month-to-month,Fiber optic,105.15,1261.8,Yes
+C00437,Male,10,One year,DSL,52.37,523.7,No
+C00438,Female,4,Month-to-month,DSL,53.01,212.04,No
+C00439,Female,69,Month-to-month,Fiber optic,93.9,6479.1,No
+C00440,Male,29,Month-to-month,No,20.6,,Yes
+C00441,Male,1,Month-to-month,DSL,70.22,70.22,No
+C00442,Female,24,Month-to-month,Fiber optic,92.42,2218.08,No
+C00443,Female,30,Month-to-month,DSL,64.53,1935.9,Yes
+C00444,female ,23,Two year,Fiber optic,74.41,1711.43,No
+C00445,Male,68,Month-to-month,Fiber optic,108.89,,Yes
+C00446,Male,43,Month-to-month,Fiber optic,101.43,4361.49,No
+C00447,Female,7,Two year,Fiber optic,85.7,599.9,No
+C00448,Male,31,Month-to-month,Fiber optic,109.0,3379.0,Yes
+C00449,Male,60,Two year,Fiber optic,108.45,6507.0,No
+C00450,Male,25,One year,Fiber optic,72.08,1802.0,No
+C00451,Male,15,Month-to-month,Fiber optic,79.72,1195.8,No
+C00452,Female,20,Month-to-month,DSL,53.54,1070.8,No
+C00453,Female,13,One year,Fiber optic,79.31,1031.03,No
+C00454,Female,48,Month-to-month,Fiber optic,75.39,3618.72,Yes
+C00455,Male,44,Month-to-month,Fiber optic,88.74,3904.56,No
+C00456,Female,69,Two year,Fiber optic,70.03,4832.07,No
+C00457,Female,8,Month-to-month,DSL,55.5,444.0,Yes
+C00458,Male,14,One year,Fiber optic,96.36,1349.04,Yes
+C00459,male ,49,Month-to-month,DSL,68.05,3334.45,No
+C00460,Female,62,Two year,No,24.39,1512.18,No
+C00461,Male,7,Two year,No,18.7,130.9,No
+C00462,Female,49,Month-to-month,Fiber optic,91.05,4461.45,Yes
+C00463,Female,45,One year,DSL,57.08,2568.6,No
+C00464,Female,56,Month-to-month,No,27.97,1566.32,No
+C00465,Female,30,Month-to-month,DSL,70.63,2118.9,Yes
+C00466,Male,4,Month-to-month,No,27.93,111.72,Yes
+C00467,Male,35,Month-to-month,No,23.72,830.2,Yes
+C00468,Female,31,Month-to-month,Fiber optic,102.44,3175.64,No
+C00469,Female,12,Month-to-month,DSL,69.23,830.76,Yes
+C00470,Female,53,Two year,No,25.48,1350.44,No
+C00471,Female,40,Month-to-month,DSL,60.1,2404.0,Yes
+C00472,Male,64,One year,Fiber optic,87.28,5585.92,No
+C00473,Male,51,Month-to-month,DSL,45.22,2306.22,No
+C00474,Female,67,Two year,Fiber optic,72.87,4882.29,No
+C00475,Female,41,Month-to-month,Fiber optic,96.22,3945.02,Yes
+C00476,Male,29,Month-to-month,Fiber optic,84.95,2463.55,Yes
+C00477,Male,1,Two year,Fiber optic,102.17,102.17,No
+C00478,Male,33,Month-to-month,DSL,79.69,2629.77,No
+C00479,Female,25,Month-to-month,DSL,42.12,1053.0,Yes
+C00480,Male,46,Two year,No,24.49,1126.54,No
+C00481,Female,68,Month-to-month,Fiber optic,77.96,5301.28,No
+C00482,Female,20,Month-to-month,Fiber optic,97.37,1947.4,No
+C00483,Female,49,One year,No,23.55,1153.95,No
+C00484,Female,48,Month-to-month,DSL,74.91,3595.68,No
+C00485,Male,42,Two year,Fiber optic,75.27,3161.34,No
+C00486,Male,67,One year,No,25.7,1721.9,No
+C00487,Female,15,One year,Fiber optic,103.58,1553.7,No
+C00488,Male,35,One year,Fiber optic,77.52,2713.2,No
+C00489,Female,3,Month-to-month,Fiber optic,97.53,292.59,No
+C00490,Female,60,Month-to-month,Fiber optic,77.73,4663.8,Yes
+C00491,Female,25,One year,DSL,77.08,1927.0,No
+C00492,Male,54,Two year,Fiber optic,71.67,3870.18,No
+C00493,Male,5,Month-to-month,No,27.84,139.2,Yes
+C00494,Male,38,Month-to-month,DSL,46.66,1773.08,No
+C00495,Female,11,One year,DSL,71.15,782.65,No
+C00496,Male,58,Month-to-month,DSL,48.08,2788.64,Yes
+C00497,Male,14,Month-to-month,DSL,43.41,607.74,No
+C00498,Male,21,Month-to-month,No,19.5,409.5,No
+C00499,Male,57,Month-to-month,Fiber optic,77.23,4402.11,Yes
+C00500,Female,69,Two year,No,20.17,1391.73,No
+C00501,Male,31,One year,No,26.2,812.2,No
+C00502,Male,4,Month-to-month,DSL,51.94,207.76,Yes
+C00503,Female,71,Month-to-month,Fiber optic,88.21,6262.91,Yes
+C00504,Female,54,Two year,No,19.22,1037.88,No
+C00505,Female,7,One year,Fiber optic,99.19,694.33,No
+C00506,Female,33,Two year,DSL,54.15,1786.95,No
+C00507,Male,29,Month-to-month,DSL,40.06,1161.74,No
+C00508,Female,52,Two year,Fiber optic,83.99,4367.48,No
+C00509,Male,64,Month-to-month,DSL,44.55,2851.2,No
+C00510,Female,43,Month-to-month,No,18.36,789.48,Yes
+C00511,Female,42,Month-to-month,DSL,77.11,3238.62,No
+C00512,Female,42,Month-to-month,DSL,54.14,2273.88,Yes
+C00513,Female,49,Two year,Fiber optic,74.67,3658.83,No
+C00514,Male,30,Month-to-month,Fiber optic,103.18,3095.4,Yes
+C00515,Female,56,Two year,DSL,76.2,4267.2,No
+C00516,male ,12,Month-to-month,No,19.33,231.96,No
+C00517,Female,11,Two year,Fiber optic,105.57,1161.27,No
+C00518,Female,25,Month-to-month,Fiber optic,81.07,2026.75,Yes
+C00519,Female,71,Two year,DSL,54.01,3834.71,No
+C00520,Male,39,Month-to-month,DSL,57.75,2252.25,No
+C00521,Female,50,Month-to-month,Fiber optic,93.84,4692.0,No
+C00522,Female,68,Month-to-month,Fiber optic,106.91,7269.88,Yes
+C00523,Male,59,Month-to-month,DSL,45.75,2699.25,Yes
+C00524,Female,41,One year,DSL,59.01,2419.41,No
+C00525,Female,13,Month-to-month,Fiber optic,98.57,1281.41,Yes
+C00526,Female,31,Month-to-month,DSL,55.35,1715.85,No
+C00527,Female,30,Month-to-month,Fiber optic,96.78,2903.4,No
+C00528,Female,56,Month-to-month,Fiber optic,108.24,6061.44,No
+C00529,Male,7,One year,Fiber optic,102.68,,No
+C00530,Female,37,Month-to-month,Fiber optic,93.12,3445.44,Yes
+C00531,Male,44,Two year,No,23.1,1016.4,No
+C00532,Female,6,Month-to-month,Fiber optic,92.4,554.4,Yes
+C00533,Female,40,Month-to-month,DSL,57.41,2296.4,Yes
+C00534,Female,53,Month-to-month,Fiber optic,109.9,5824.7,Yes
+C00535,Female,17,Two year,Fiber optic,95.69,1626.73,No
+C00536,Male,54,Month-to-month,DSL,54.21,2927.34,No
+C00537,Male,69,Month-to-month,DSL,41.51,2864.19,No
+C00538,Male,35,One year,DSL,75.6,2646.0,No
+C00539,Female,39,Month-to-month,DSL,61.4,2394.6,No
+C00540,Male,37,Two year,Fiber optic,71.41,2642.17,No
+C00541,Male,6,One year,DSL,69.5,417.0,No
+C00542,Male,16,Month-to-month,DSL,50.28,804.48,No
+C00543,Male,22,Month-to-month,Fiber optic,98.03,2156.66,No
+C00544,Male,19,One year,No,21.83,414.77,No
+C00545,Female,44,One year,Fiber optic,80.58,3545.52,No
+C00546,Female,68,One year,Fiber optic,97.34,6619.12,No
+C00547,Female,40,Month-to-month,No,27.18,1087.2,No
+C00548,Male,34,One year,Fiber optic,80.68,2743.12,No
+C00549,male ,24,One year,DSL,79.73,,Yes
+C00550,Male,13,Month-to-month,DSL,69.01,897.13,Yes
+C00551,Male,27,One year,No,19.2,518.4,No
+C00552,Female,32,One year,Fiber optic,96.42,3085.44,No
+C00553,Female,35,Two year,DSL,53.31,1865.85,No
+C00554,Male,25,Two year,DSL,59.68,1492.0,No
+C00555,Male,13,One year,Fiber optic,72.82,946.66,Yes
+C00556,Female,34,One year,Fiber optic,83.19,2828.46,No
+C00557,Female,8,Two year,DSL,78.17,625.36,No
+C00558,Female,7,Month-to-month,DSL,43.63,305.41,No
+C00559,Female,25,Month-to-month,Fiber optic,71.57,1789.25,No
+C00560,Male,56,Two year,DSL,47.72,2672.32,No
+C00561,Male,63,One year,DSL,57.97,3652.11,Yes
+C00562,Male,66,Month-to-month,DSL,74.97,4948.02,No
+C00563,Male,2,Month-to-month,DSL,41.83,83.66,Yes
+C00564,Male,12,Two year,DSL,63.64,763.68,No
+C00565,Male,43,Month-to-month,No,21.24,913.32,No
+C00566,Female,27,Two year,DSL,53.42,1442.34,No
+C00567,male ,5,Month-to-month,Fiber optic,101.64,508.2,Yes
+C00568,Male,11,Month-to-month,DSL,51.35,564.85,No
+C00569,Male,66,One year,DSL,46.98,3100.68,No
+C00570,Male,44,Two year,Fiber optic,92.31,4061.64,No
+C00571,Male,26,One year,Fiber optic,77.75,2021.5,No
+C00572,Male,6,Two year,DSL,57.39,344.34,No
+C00573,Female,68,Month-to-month,Fiber optic,101.42,6896.56,No
+C00574,Male,41,One year,Fiber optic,74.41,3050.81,No
+C00575,Male,6,One year,No,22.55,135.3,No
+C00576,Female,25,Two year,Fiber optic,71.28,1782.0,No
+C00577,Male,37,Month-to-month,DSL,65.52,2424.24,Yes
+C00578,Male,62,Two year,No,22.63,1403.06,No
+C00579,Male,28,Month-to-month,No,23.74,664.72,Yes
+C00580,Male,64,One year,Fiber optic,91.24,5839.36,No
+C00581,Female,52,One year,No,24.48,1272.96,No
+C00582,Female,3,Month-to-month,No,25.03,75.09,Yes
+C00583,Male,9,Month-to-month,Fiber optic,97.63,878.67,No
+C00584,Female,42,Month-to-month,DSL,77.81,3268.02,No
+C00585,Male,46,Month-to-month,Fiber optic,92.35,4248.1,Yes
+C00586,Male,26,One year,DSL,52.82,1373.32,No
+C00587,Female,62,Month-to-month,DSL,58.81,3646.22,No
+C00588,Male,8,Two year,Fiber optic,105.36,842.88,Yes
+C00589,Male,18,Month-to-month,DSL,60.83,1094.94,Yes
+C00590,Female,2,Month-to-month,Fiber optic,72.52,145.04,No
+C00591,Female,41,One year,DSL,61.21,2509.61,No
+C00592,Male,61,Month-to-month,Fiber optic,81.53,4973.33,Yes
+C00593,Female,22,Month-to-month,No,19.53,429.66,Yes
+C00594,Male,47,Month-to-month,Fiber optic,92.5,4347.5,Yes
+C00595,Female,3,Month-to-month,Fiber optic,89.98,,Yes
+C00596,Female,37,Month-to-month,No,24.67,912.79,No
+C00597,Female,61,Month-to-month,No,21.08,1285.88,No
+C00598,Female,24,Month-to-month,DSL,77.43,1858.32,Yes
+C00599,Female,65,Two year,Fiber optic,89.62,5825.3,Yes
+C00600,Male,47,Two year,Fiber optic,70.49,3313.03,No
+C00601,Male,53,Month-to-month,No,27.7,1468.1,No
+C00602,Female,18,One year,Fiber optic,88.98,1601.64,Yes
+C00603,Female,34,Month-to-month,Fiber optic,92.23,3135.82,Yes
+C00604,Female,38,Month-to-month,No,22.63,,Yes
+C00605,Male,60,One year,Fiber optic,96.64,5798.4,No
+C00606,Male,8,Month-to-month,DSL,59.22,473.76,Yes
+C00607,Male,2,One year,No,21.2,42.4,No
+C00608,Male,45,Month-to-month,Fiber optic,81.67,3675.15,Yes
+C00609,Male,41,Month-to-month,No,21.01,861.41,No
+C00610,Male,18,Month-to-month,Fiber optic,90.73,1633.14,Yes
+C00611,Male,24,Month-to-month,DSL,67.59,1622.16,No
+C00612,Female,14,Two year,No,21.12,295.68,No
+C00613,Male,15,Month-to-month,Fiber optic,104.27,1564.05,Yes
+C00614,Male,14,One year,Fiber optic,100.99,1413.86,Yes
+C00615,Male,5,Two year,Fiber optic,96.7,483.5,No
+C00616,Male,11,Month-to-month,Fiber optic,99.85,1098.35,Yes
+C00617,Male,1,Month-to-month,DSL,78.57,,No
+C00618,Female,60,Two year,Fiber optic,93.58,5614.8,No
+C00619,Female,52,Month-to-month,Fiber optic,109.38,5687.76,Yes
+C00620,Male,41,Month-to-month,DSL,58.28,2389.48,No
+C00621,Female,54,Month-to-month,Fiber optic,72.78,3930.12,No
+C00622,Male,66,Month-to-month,DSL,45.73,3018.18,No
+C00623,Female,43,Two year,Fiber optic,103.76,4461.68,No
+C00624,Female,51,Two year,Fiber optic,96.67,4930.17,No
+C00625,Male,63,Month-to-month,Fiber optic,107.7,6785.1,No
+C00626,Female,41,Month-to-month,Fiber optic,94.88,3890.08,No
+C00627,Female,62,One year,DSL,72.38,4487.56,Yes
+C00628,Female,57,Month-to-month,Fiber optic,85.05,4847.85,No
+C00629,Female,55,Month-to-month,Fiber optic,98.63,5424.65,No
+C00630,Female,64,Two year,Fiber optic,80.54,5154.56,No
+C00631,Female,5,Month-to-month,Fiber optic,84.66,423.3,No
+C00632,Male,45,Month-to-month,Fiber optic,72.26,3251.7,Yes
+C00633,female ,21,Month-to-month,Fiber optic,83.04,1743.84,No
+C00634,Male,2,Month-to-month,No,23.73,47.46,No
+C00635,Male,43,Month-to-month,Fiber optic,81.98,3525.14,No
+C00636,Male,36,Month-to-month,Fiber optic,81.89,2948.04,No
+C00637,Female,72,Month-to-month,No,25.96,1869.12,No
+C00638,Male,25,Month-to-month,Fiber optic,80.05,2001.25,No
+C00639,Male,59,Month-to-month,Fiber optic,95.52,5635.68,No
+C00640,Male,18,Month-to-month,Fiber optic,99.86,1797.48,Yes
+C00641,male ,34,Two year,No,24.01,816.34,No
+C00642,male ,39,Two year,DSL,57.45,2240.55,No
+C00643,Male,35,Two year,DSL,74.1,2593.5,No
+C00644,Male,8,Month-to-month,No,24.57,196.56,Yes
+C00645,Male,64,One year,No,27.5,1760.0,No
+C00646,Male,40,Month-to-month,Fiber optic,93.37,3734.8,Yes
+C00647,Female,35,Month-to-month,Fiber optic,80.17,2805.95,Yes
+C00648,Male,31,Month-to-month,No,21.63,670.53,No
+C00649,Female,4,Two year,No,24.91,99.64,No
+C00650,Female,46,Two year,No,20.36,,No
+C00651,Female,38,Two year,Fiber optic,102.91,3910.58,No
+C00652,Female,52,One year,DSL,43.2,2246.4,No
+C00653,Female,12,Two year,No,21.52,258.24,No
+C00654,Female,6,Month-to-month,DSL,57.74,346.44,Yes
+C00655,Female,20,Month-to-month,Fiber optic,98.54,1970.8,Yes
+C00656,Male,61,Month-to-month,No,23.93,1459.73,Yes
+C00657,Male,48,Month-to-month,No,27.48,1319.04,No
+C00658,Female,25,Two year,Fiber optic,104.07,2601.75,No
+C00659,Male,1,One year,DSL,76.8,76.8,No
+C00660,Female,34,Two year,Fiber optic,89.77,3052.18,No
+C00661,Female,23,Month-to-month,Fiber optic,75.84,1744.32,No
+C00662,Female,10,One year,Fiber optic,75.33,753.3,No
+C00663,male ,12,Month-to-month,DSL,77.24,926.88,Yes
+C00664,Female,48,Month-to-month,Fiber optic,85.79,4117.92,No
+C00665,Male,43,Month-to-month,No,23.3,1001.9,Yes
+C00666,Female,35,Month-to-month,DSL,51.32,1796.2,No
+C00667,Female,21,Month-to-month,Fiber optic,109.78,2305.38,No
+C00668,Female,29,Month-to-month,Fiber optic,88.81,2575.49,Yes
+C00669,Female,71,Month-to-month,DSL,73.83,5241.93,Yes
+C00670,Male,65,Month-to-month,No,20.12,,No
+C00671,Male,63,Month-to-month,DSL,41.04,2585.52,No
+C00672,Female,10,Month-to-month,DSL,59.19,591.9,Yes
+C00673,Male,57,One year,Fiber optic,99.26,5657.82,No
+C00674,Female,7,Month-to-month,DSL,64.09,448.63,Yes
+C00675,Female,20,Two year,Fiber optic,86.1,1722.0,No
+C00676,Female,16,Two year,Fiber optic,73.84,1181.44,No
+C00677,Female,54,Month-to-month,No,22.26,1202.04,Yes
+C00678,Female,19,One year,No,18.84,357.96,No
+C00679,Male,38,Two year,No,18.48,702.24,No
+C00680,Male,59,Month-to-month,DSL,50.14,2958.26,Yes
+C00681,Female,23,Month-to-month,No,25.04,575.92,Yes
+C00682,male ,23,Month-to-month,Fiber optic,73.13,1681.99,No
+C00683,Female,21,Month-to-month,DSL,56.2,1180.2,No
+C00684,Male,46,Two year,DSL,67.0,3082.0,No
+C00685,Male,24,Month-to-month,No,24.5,588.0,No
+C00686,female ,18,One year,DSL,46.64,839.52,No
+C00687,Female,31,Month-to-month,Fiber optic,92.78,2876.18,Yes
+C00688,Female,70,Two year,No,23.13,1619.1,No
+C00689,Female,2,Month-to-month,Fiber optic,82.63,165.26,Yes
+C00690,Male,57,One year,DSL,51.52,2936.64,No
+C00691,Female,59,One year,Fiber optic,81.74,4822.66,No
+C00692,Female,20,Two year,DSL,69.97,1399.4,No
+C00693,Male,63,Month-to-month,Fiber optic,78.38,4937.94,No
+C00694,Female,64,Two year,Fiber optic,72.55,4643.2,No
+C00695,Male,5,Two year,DSL,75.85,379.25,No
+C00696,Male,56,Two year,DSL,70.23,3932.88,No
+C00697,Female,13,Month-to-month,Fiber optic,74.72,971.36,No
+C00698,Male,46,Month-to-month,Fiber optic,75.51,3473.46,Yes
+C00699,Male,36,Month-to-month,DSL,54.9,1976.4,No
+C00700,Female,29,Month-to-month,Fiber optic,87.15,2527.35,No
+C00701,Female,1,Month-to-month,DSL,42.78,42.78,Yes
+C00702,Female,19,One year,No,25.13,477.47,No
+C00703,Male,70,Two year,No,21.44,1500.8,No
+C00704,Female,26,Month-to-month,No,22.42,582.92,Yes
+C00705,Female,10,Two year,Fiber optic,83.38,833.8,Yes
+C00706,Male,39,Month-to-month,DSL,46.4,1809.6,No
+C00707,Male,54,Month-to-month,No,21.73,1173.42,No
+C00708,Male,57,Two year,Fiber optic,99.47,5669.79,No
+C00709,Female,17,Month-to-month,DSL,49.91,848.47,No
+C00710,Female,54,Month-to-month,No,26.89,1452.06,No
+C00711,Female,71,Month-to-month,DSL,50.55,3589.05,No
+C00712,Male,20,Month-to-month,Fiber optic,75.08,1501.6,No
+C00713,Male,4,Month-to-month,DSL,54.77,219.08,No
+C00714,Male,66,Month-to-month,Fiber optic,84.86,5600.76,No
+C00715,Male,39,Month-to-month,No,22.89,892.71,Yes
+C00716,Male,72,One year,DSL,55.09,3966.48,No
+C00717,Female,57,Month-to-month,DSL,69.11,3939.27,No
+C00718,Male,69,Month-to-month,Fiber optic,96.82,6680.58,Yes
+C00719,Male,39,Two year,DSL,62.37,2432.43,No
+C00720,Male,60,Month-to-month,DSL,66.33,3979.8,No
+C00721,Female,56,One year,Fiber optic,91.34,5115.04,No
+C00722,Female,67,Month-to-month,Fiber optic,80.29,5379.43,Yes
+C00723,Male,52,Month-to-month,DSL,78.44,4078.88,No
+C00724,Male,41,Month-to-month,Fiber optic,107.66,4414.06,Yes
+C00725,Male,49,One year,No,23.53,1152.97,Yes
+C00726,Female,70,Month-to-month,No,23.55,1648.5,No
+C00727,Female,64,Two year,Fiber optic,108.72,6958.08,No
+C00728,Female,5,One year,Fiber optic,88.59,,No
+C00729,Male,48,Month-to-month,No,26.41,1267.68,Yes
+C00730,Female,15,Month-to-month,No,26.78,401.7,Yes
+C00731,female ,33,Two year,No,24.62,812.46,No
+C00732,Female,0,One year,DSL,40.38,,No
+C00733,Female,9,Month-to-month,DSL,72.64,653.76,Yes
+C00734,Male,22,Month-to-month,No,19.25,423.5,No
+C00735,Male,35,Month-to-month,DSL,47.66,1668.1,No
+C00736,Female,46,Month-to-month,Fiber optic,89.71,4126.66,Yes
+C00737,Male,64,Month-to-month,DSL,66.39,4248.96,No
+C00738,Male,16,One year,Fiber optic,92.8,1484.8,No
+C00739,Male,68,One year,DSL,75.32,5121.76,No
+C00740,Male,52,Month-to-month,Fiber optic,97.21,5054.92,No
+C00741,Male,68,Two year,Fiber optic,70.21,4774.28,No
+C00742,Female,9,Month-to-month,No,18.63,167.67,No
+C00743,Male,42,One year,No,27.59,1158.78,No
+C00744,Female,56,One year,DSL,63.16,3536.96,Yes
+C00745,Male,16,One year,Fiber optic,102.1,1633.6,No
+C00746,Female,48,Month-to-month,Fiber optic,94.69,4545.12,No
+C00747,male ,12,Two year,Fiber optic,107.5,1290.0,No
+C00748,Male,24,One year,No,21.55,517.2,No
+C00749,Male,7,Two year,Fiber optic,93.38,653.66,No
+C00750,Male,43,Month-to-month,Fiber optic,108.81,4678.83,Yes
+C00751,Female,25,Month-to-month,DSL,42.74,1068.5,No
+C00752,Male,72,Month-to-month,No,19.62,1412.64,No
+C00753,Female,28,Two year,DSL,48.53,1358.84,No
+C00754,Male,0,Month-to-month,Fiber optic,72.95,,Yes
+C00755,Female,46,Two year,Fiber optic,71.19,3274.74,No
+C00756,Male,25,Month-to-month,Fiber optic,103.72,2593.0,No
+C00757,Female,58,Month-to-month,Fiber optic,102.38,5938.04,No
+C00758,Female,18,Month-to-month,No,23.33,419.94,No
+C00759,Female,5,Month-to-month,DSL,74.18,370.9,Yes
+C00760,Female,62,Two year,Fiber optic,73.26,4542.12,Yes
+C00761,Male,41,Month-to-month,DSL,59.33,2432.53,No
+C00762,Female,57,Two year,No,26.89,1532.73,No
+C00763,Female,10,Month-to-month,Fiber optic,90.75,907.5,Yes
+C00764,Male,63,Month-to-month,Fiber optic,85.29,5373.27,No
+C00765,Male,69,Month-to-month,DSL,77.06,5317.14,Yes
+C00766,female ,32,One year,Fiber optic,102.62,3283.84,No
+C00767,Male,44,Month-to-month,DSL,56.23,2474.12,No
+C00768,Male,26,Month-to-month,DSL,71.44,1857.44,No
+C00769,Male,53,Month-to-month,Fiber optic,88.0,4664.0,No
+C00770,Female,45,One year,Fiber optic,86.77,3904.65,No
+C00771,Female,4,One year,No,21.3,85.2,No
+C00772,Female,50,Month-to-month,Fiber optic,85.46,4273.0,No
+C00773,Female,70,Month-to-month,Fiber optic,103.06,7214.2,Yes
+C00774,Male,67,Month-to-month,Fiber optic,72.3,4844.1,No
+C00775,Female,53,Month-to-month,DSL,78.2,4144.6,Yes
+C00776,Male,20,One year,DSL,63.5,1270.0,No
+C00777,Male,51,Month-to-month,DSL,53.16,2711.16,No
+C00778,Female,58,Month-to-month,Fiber optic,103.71,6015.18,No
+C00779,Male,55,Two year,DSL,47.34,2603.7,No
+C00780,Male,68,Month-to-month,Fiber optic,106.65,7252.2,Yes
+C00781,Male,13,Month-to-month,DSL,56.4,733.2,Yes
+C00782,Male,59,One year,Fiber optic,99.84,5890.56,Yes
+C00783,Female,62,One year,DSL,66.28,4109.36,No
+C00784,Male,2,Month-to-month,DSL,44.97,89.94,Yes
+C00785,Male,45,Month-to-month,Fiber optic,98.58,4436.1,Yes
+C00786,Male,6,Month-to-month,DSL,55.1,330.6,Yes
+C00787,Male,1,Month-to-month,Fiber optic,77.69,77.69,No
+C00788,Female,65,Month-to-month,Fiber optic,83.09,5400.85,Yes
+C00789,Female,45,Month-to-month,Fiber optic,70.6,3177.0,Yes
+C00790,Male,8,Month-to-month,No,23.0,184.0,No
+C00791,Female,41,Month-to-month,No,27.72,1136.52,No
+C00792,Male,8,One year,Fiber optic,94.34,754.72,No
+C00793,Female,15,One year,Fiber optic,99.52,1492.8,Yes
+C00794,Female,4,Month-to-month,Fiber optic,99.01,396.04,No
+C00795,Female,66,One year,DSL,72.51,4785.66,No
+C00796,Male,31,Month-to-month,No,26.73,828.63,No
+C00797,Male,24,Month-to-month,Fiber optic,109.68,2632.32,Yes
+C00798,Female,59,Month-to-month,Fiber optic,98.87,5833.33,Yes
+C00799,Female,61,Month-to-month,Fiber optic,108.9,6642.9,Yes
+C00800,Male,61,Two year,Fiber optic,85.26,5200.86,No
+C00801,Female,48,Month-to-month,DSL,55.01,2640.48,Yes
+C00802,Female,0,Two year,Fiber optic,90.03,,No
+C00803,Male,62,Month-to-month,Fiber optic,109.5,6789.0,No
+C00804,Male,32,Month-to-month,DSL,53.94,1726.08,No
+C00805,Male,31,Two year,Fiber optic,71.38,2212.78,No
+C00806,Female,18,Month-to-month,Fiber optic,94.09,1693.62,Yes
+C00807,Female,10,One year,DSL,56.92,569.2,No
+C00808,Female,11,One year,Fiber optic,92.9,1021.9,Yes
+C00809,Female,21,Month-to-month,No,24.96,524.16,No
+C00810,Male,17,Month-to-month,Fiber optic,77.28,1313.76,No
+C00811,Male,24,Two year,Fiber optic,106.09,2546.16,No
+C00812,Male,15,Month-to-month,Fiber optic,83.69,1255.35,No
+C00813,Female,5,Two year,Fiber optic,90.89,454.45,No
+C00814,Female,54,Month-to-month,Fiber optic,97.27,5252.58,Yes
+C00815,male ,45,Month-to-month,No,26.71,1201.95,No
+C00816,Female,67,Month-to-month,Fiber optic,97.97,6563.99,No
+C00817,Male,0,One year,No,18.17,,No
+C00818,Female,56,One year,Fiber optic,89.38,5005.28,No
+C00819,Male,12,Two year,DSL,47.8,573.6,No
+C00820,Female,38,Two year,No,22.67,861.46,No
+C00821,Female,27,Month-to-month,Fiber optic,107.77,2909.79,No
+C00822,Female,28,One year,DSL,78.06,2185.68,No
+C00823,Female,28,One year,No,24.44,684.32,No
+C00824,Male,55,Two year,No,18.88,1038.4,No
+C00825,Male,47,Month-to-month,Fiber optic,82.53,3878.91,Yes
+C00826,Male,40,Two year,DSL,77.36,3094.4,No
+C00827,Female,58,Month-to-month,Fiber optic,102.65,5953.7,No
+C00828,Female,4,One year,DSL,79.61,318.44,No
+C00829,Male,37,Month-to-month,DSL,79.25,2932.25,No
+C00830,Male,22,Month-to-month,No,26.15,575.3,No
+C00831,Male,60,Month-to-month,No,23.28,1396.8,Yes
+C00832,Female,12,Month-to-month,Fiber optic,100.09,1201.08,No
+C00833,Male,56,One year,DSL,45.79,2564.24,No
+C00834,Male,13,Two year,DSL,45.9,596.7,No
+C00835,Female,22,Two year,No,21.38,470.36,No
+C00836,Male,50,Month-to-month,DSL,78.18,3909.0,No
+C00837,male ,48,Two year,Fiber optic,96.13,4614.24,Yes
+C00838,Female,61,One year,Fiber optic,99.81,6088.41,No
+C00839,Female,41,Month-to-month,Fiber optic,106.36,4360.76,No
+C00840,Male,68,Two year,DSL,44.96,3057.28,No
+C00841,Male,0,One year,DSL,44.92,,Yes
+C00842,Male,4,Month-to-month,Fiber optic,74.99,299.96,Yes
+C00843,Female,66,Month-to-month,No,19.4,1280.4,No
+C00844,Male,12,Month-to-month,DSL,41.47,497.64,No
+C00845,Male,45,Month-to-month,Fiber optic,99.16,4462.2,Yes
+C00846,Male,32,Month-to-month,DSL,45.73,1463.36,No
+C00847,Male,65,One year,DSL,46.14,2999.1,No
+C00848,Male,14,Month-to-month,DSL,53.17,744.38,No
+C00849,Female,1,Month-to-month,Fiber optic,109.18,109.18,No
+C00850,Male,12,Two year,DSL,74.62,895.44,No
+C00851,Female,23,One year,Fiber optic,99.65,2291.95,No
+C00852,Female,65,Month-to-month,DSL,45.71,2971.15,Yes
+C00853,Female,53,Month-to-month,DSL,79.45,4210.85,No
+C00854,Male,29,One year,Fiber optic,104.32,3025.28,No
+C00855,Female,11,Month-to-month,Fiber optic,72.3,795.3,Yes
+C00856,Male,17,Two year,DSL,79.92,1358.64,No
+C00857,Male,54,One year,DSL,49.77,2687.58,No
+C00858,Female,67,Two year,No,19.33,1295.11,No
+C00859,Female,14,Month-to-month,Fiber optic,97.16,1360.24,No
+C00860,Female,72,Month-to-month,Fiber optic,106.92,7698.24,No
+C00861,Male,7,Two year,Fiber optic,94.62,662.34,Yes
+C00862,Male,55,Month-to-month,DSL,60.57,3331.35,Yes
+C00863,Female,60,Month-to-month,Fiber optic,81.97,4918.2,No
+C00864,Male,17,Month-to-month,Fiber optic,87.36,1485.12,Yes
+C00865,Female,42,Month-to-month,No,22.79,957.18,No
+C00866,Female,16,Month-to-month,Fiber optic,100.58,1609.28,No
+C00867,Female,2,Two year,Fiber optic,83.76,167.52,Yes
+C00868,Male,55,One year,DSL,43.3,2381.5,No
+C00869,Male,33,One year,No,19.98,659.34,No
+C00870,Male,19,Two year,Fiber optic,75.29,1430.51,No
+C00871,Female,52,Month-to-month,DSL,79.2,4118.4,No
+C00872,Male,34,Month-to-month,Fiber optic,107.72,3662.48,No
+C00873,Female,27,One year,Fiber optic,81.21,2192.67,No
+C00874,Female,1,Month-to-month,DSL,45.21,45.21,No
+C00875,Male,49,Month-to-month,Fiber optic,74.25,3638.25,Yes
+C00876,Male,12,Month-to-month,Fiber optic,91.86,1102.32,No
+C00877,Female,70,Month-to-month,DSL,70.37,4925.9,No
+C00878,Male,55,One year,Fiber optic,86.76,4771.8,Yes
+C00879,Male,7,Two year,DSL,69.63,487.41,No
+C00880,Male,49,One year,DSL,64.29,3150.21,Yes
+C00881,Male,58,Two year,DSL,50.35,2920.3,No
+C00882,Male,30,Month-to-month,Fiber optic,95.58,2867.4,Yes
+C00883,Female,26,Month-to-month,DSL,53.9,1401.4,No
+C00884,Male,37,Month-to-month,Fiber optic,72.29,2674.73,Yes
+C00885,Male,13,Month-to-month,DSL,77.83,1011.79,No
+C00886,Female,34,Month-to-month,Fiber optic,95.19,3236.46,Yes
+C00887,Male,11,Two year,DSL,72.62,798.82,No
+C00888,Female,20,Month-to-month,No,19.88,397.6,Yes
+C00889,Male,12,Two year,DSL,70.02,840.24,No
+C00890,Male,5,One year,Fiber optic,100.8,504.0,No
+C00891,Female,43,Month-to-month,No,25.6,1100.8,No
+C00892,Male,7,Month-to-month,DSL,61.74,432.18,Yes
+C00893,Female,18,Two year,Fiber optic,78.97,1421.46,No
+C00894,Female,14,One year,DSL,48.98,685.72,No
+C00895,Male,10,Two year,No,23.3,233.0,No
+C00896,Male,36,One year,Fiber optic,74.16,2669.76,No
+C00897,Male,19,Two year,DSL,45.91,872.29,No
+C00898,Female,35,Month-to-month,Fiber optic,82.92,2902.2,Yes
+C00899,Female,42,Month-to-month,Fiber optic,107.76,4525.92,No
+C00900,Male,49,Two year,Fiber optic,98.6,4831.4,No
+C00901,Male,2,Month-to-month,Fiber optic,88.96,177.92,No
+C00902,Male,70,Month-to-month,No,26.28,1839.6,Yes
+C00903,Male,54,Month-to-month,Fiber optic,98.06,5295.24,No
+C00904,Female,31,Month-to-month,Fiber optic,92.77,2875.87,Yes
+C00905,Male,56,One year,DSL,51.47,2882.32,No
+C00906,Male,54,Month-to-month,DSL,62.17,3357.18,No
+C00907,Male,11,Month-to-month,DSL,45.01,495.11,No
+C00908,Female,9,Two year,No,24.42,219.78,No
+C00909,Male,13,Month-to-month,Fiber optic,84.51,1098.63,Yes
+C00910,Male,39,One year,Fiber optic,78.07,3044.73,Yes
+C00911,Male,5,Two year,Fiber optic,73.73,368.65,No
+C00912,male ,45,Month-to-month,No,22.07,993.15,No
+C00913,Male,61,Two year,DSL,51.6,3147.6,No
+C00914,Female,27,Month-to-month,No,19.61,529.47,No
+C00915,Male,37,Month-to-month,Fiber optic,104.24,3856.88,No
+C00916,Male,19,One year,DSL,43.9,834.1,No
+C00917,Female,21,Month-to-month,No,21.63,454.23,Yes
+C00918,Female,32,Month-to-month,DSL,76.97,2463.04,No
+C00919,Female,16,Month-to-month,Fiber optic,90.5,1448.0,Yes
+C00920,Male,5,Two year,DSL,69.64,,No
+C00921,Female,51,Month-to-month,No,24.69,1259.19,Yes
+C00922,Female,13,Month-to-month,No,19.99,259.87,Yes
+C00923,Male,14,One year,Fiber optic,71.53,1001.42,No
+C00924,Female,7,One year,No,22.73,159.11,Yes
+C00925,Male,10,One year,Fiber optic,80.96,809.6,No
+C00926,Female,6,Month-to-month,Fiber optic,106.07,636.42,Yes
+C00927,Male,20,Month-to-month,No,23.7,474.0,No
+C00928,Male,18,One year,Fiber optic,109.45,1970.1,No
+C00929,Female,63,Two year,No,22.06,,No
+C00930,Male,57,Two year,DSL,41.46,2363.22,No
+C00931,Female,26,Month-to-month,No,18.14,471.64,No
+C00932,Female,63,Two year,DSL,56.42,3554.46,No
+C00933,Female,54,Month-to-month,Fiber optic,92.11,4973.94,Yes
+C00934,Female,12,One year,No,24.5,294.0,No
+C00935,Male,69,One year,Fiber optic,87.76,6055.44,No
+C00936,female ,14,One year,Fiber optic,88.78,1242.92,No
+C00937,male ,28,Month-to-month,DSL,66.35,1857.8,No
+C00938,Female,4,Two year,Fiber optic,76.14,304.56,No
+C00939,Female,55,One year,Fiber optic,108.94,5991.7,No
+C00940,Male,22,One year,Fiber optic,82.72,1819.84,No
+C00941,male ,33,Two year,No,18.93,624.69,No
+C00942,Male,10,One year,DSL,69.37,693.7,No
+C00943,Male,38,Two year,Fiber optic,103.62,3937.56,No
+C00944,Female,2,Two year,DSL,44.14,88.28,No
+C00945,Male,9,Month-to-month,DSL,73.53,661.77,Yes
+C00946,Male,26,One year,DSL,52.54,1366.04,No
+C00947,Female,4,One year,Fiber optic,83.71,,No
+C00948,Male,3,Month-to-month,DSL,70.44,211.32,Yes
+C00949,Female,16,Month-to-month,Fiber optic,89.26,1428.16,No
+C00950,Female,24,Two year,Fiber optic,77.92,1870.08,No
+C00951,Female,62,Month-to-month,Fiber optic,87.85,5446.7,Yes
+C00952,Female,47,One year,No,26.89,1263.83,No
+C00953,Male,67,Two year,Fiber optic,71.2,4770.4,No
+C00954,Female,18,Month-to-month,DSL,52.74,949.32,Yes
+C00955,Male,49,One year,Fiber optic,78.49,3846.01,No
+C00956,Female,55,One year,Fiber optic,82.8,4554.0,No
+C00957,Male,41,Month-to-month,DSL,40.85,1674.85,No
+C00958,Female,51,Month-to-month,Fiber optic,91.34,4658.34,Yes
+C00959,Female,44,Month-to-month,Fiber optic,92.26,4059.44,Yes
+C00960,Female,15,One year,No,20.24,303.6,No
+C00961,Male,28,One year,Fiber optic,77.65,2174.2,No
+C00962,Male,14,Two year,Fiber optic,82.17,1150.38,No
+C00963,Female,15,One year,Fiber optic,104.48,1567.2,No
+C00964,Female,30,Month-to-month,DSL,79.05,2371.5,No
+C00965,Female,45,One year,DSL,66.38,2987.1,No
+C00966,Female,27,Month-to-month,DSL,59.51,1606.77,No
+C00967,Female,58,Month-to-month,DSL,44.23,2565.34,No
+C00968,Male,51,Month-to-month,Fiber optic,81.11,4136.61,No
+C00969,Female,14,Month-to-month,Fiber optic,105.76,1480.64,No
+C00970,Male,45,One year,Fiber optic,76.02,3420.9,Yes
+C00971,Male,54,Month-to-month,Fiber optic,77.58,4189.32,No
+C00972,Male,14,One year,Fiber optic,72.13,1009.82,Yes
+C00973,Male,51,One year,Fiber optic,74.05,3776.55,No
+C00974,Male,36,Month-to-month,DSL,60.13,2164.68,No
+C00975,Male,21,One year,Fiber optic,105.99,2225.79,No
+C00976,Male,21,Two year,DSL,63.76,1338.96,No
+C00977,Male,2,Month-to-month,DSL,73.41,146.82,Yes
+C00978,Male,42,Two year,DSL,79.59,3342.78,No
+C00979,Male,42,Month-to-month,No,27.02,1134.84,No
+C00980,Female,28,Month-to-month,DSL,59.91,1677.48,No
+C00981,Male,48,Month-to-month,DSL,75.09,3604.32,No
+C00982,Female,42,One year,Fiber optic,86.69,3640.98,Yes
+C00983,Male,58,Month-to-month,DSL,53.88,3125.04,Yes
+C00984,Male,37,Month-to-month,DSL,52.15,1929.55,No
+C00985,Female,15,Two year,Fiber optic,82.23,1233.45,Yes
+C00986,Male,64,Two year,DSL,46.2,2956.8,No
+C00987,Male,37,Two year,Fiber optic,88.93,3290.41,No
+C00988,Female,39,Two year,Fiber optic,87.43,3409.77,No
+C00989,Female,38,One year,Fiber optic,81.89,3111.82,No
+C00990,female ,40,Month-to-month,DSL,54.3,2172.0,No
+C00991,Female,53,One year,Fiber optic,75.62,4007.86,No
+C00992,Male,16,Two year,Fiber optic,70.24,1123.84,No
+C00993,Male,13,Two year,Fiber optic,73.9,960.7,No
+C00994,Female,71,Month-to-month,DSL,48.94,3474.74,No
+C00995,Male,62,Two year,DSL,42.69,2646.78,No
+C00996,Female,64,Month-to-month,Fiber optic,72.23,4622.72,No
+C00997,Male,15,One year,Fiber optic,95.45,1431.75,No
+C00998,Female,12,Month-to-month,No,21.91,262.92,No
+C00999,Female,36,Month-to-month,DSL,40.44,1455.84,No
+C01000,Male,17,Two year,DSL,51.08,868.36,No
+C01001,Male,49,One year,DSL,46.06,2256.94,No
+C01002,Male,38,One year,No,22.84,867.92,No
+C01003,Male,67,Two year,Fiber optic,97.91,6559.97,No
+C01004,Male,20,Two year,Fiber optic,96.61,1932.2,No
+C01005,Male,49,Two year,DSL,42.57,2085.93,No
+C01006,Male,3,Month-to-month,No,21.78,65.34,No
+C01007,Male,36,Month-to-month,Fiber optic,99.69,3588.84,No
+C01008,Female,26,One year,Fiber optic,75.62,1966.12,No
+C01009,Male,67,One year,DSL,62.81,4208.27,No
+C01010,Male,48,Month-to-month,No,23.17,1112.16,Yes
+C01011,Male,28,Month-to-month,No,21.9,613.2,Yes
+C01012,Male,30,Month-to-month,No,21.99,659.7,Yes
+C01013,Male,33,Two year,DSL,56.86,1876.38,No
+C01014,Male,7,One year,Fiber optic,72.92,510.44,No
+C01015,Male,53,Month-to-month,DSL,43.22,2290.66,No
+C01016,male ,28,Month-to-month,DSL,52.14,1459.92,No
+C01017,Female,25,Two year,DSL,67.28,1682.0,No
+C01018,Female,54,Month-to-month,DSL,44.72,2414.88,No
+C01019,Male,29,Month-to-month,Fiber optic,70.4,2041.6,No
+C01020,Male,31,Month-to-month,No,19.81,614.11,Yes
+C01021,Female,50,Month-to-month,DSL,43.07,2153.5,No
+C01022,Female,56,Two year,DSL,71.21,3987.76,No
+C01023,Male,13,Month-to-month,Fiber optic,106.02,1378.26,Yes
+C01024,Female,39,Month-to-month,DSL,54.9,2141.1,Yes
+C01025,Male,14,Month-to-month,Fiber optic,103.45,1448.3,Yes
+C01026,Male,63,One year,Fiber optic,85.3,5373.9,No
+C01027,Male,44,Month-to-month,No,21.36,939.84,No
+C01028,Female,55,Month-to-month,No,25.52,1403.6,No
+C01029,Male,59,Two year,Fiber optic,98.77,5827.43,No
+C01030,Female,35,Month-to-month,Fiber optic,80.0,2800.0,Yes
+C01031,female ,1,Month-to-month,Fiber optic,92.74,92.74,Yes
+C01032,Female,45,Month-to-month,DSL,48.71,2191.95,No
+C01033,Male,33,Month-to-month,DSL,74.76,2467.08,No
+C01034,Female,23,One year,DSL,63.2,1453.6,No
+C01035,Male,45,Month-to-month,DSL,49.39,2222.55,No
+C01036,Female,47,Month-to-month,No,22.26,1046.22,Yes
+C01037,Male,47,Month-to-month,DSL,64.88,3049.36,Yes
+C01038,Male,40,Month-to-month,DSL,60.33,2413.2,Yes
+C01039,Female,10,Month-to-month,No,23.65,236.5,No
+C01040,Female,67,Month-to-month,DSL,66.37,4446.79,Yes
+C01041,Female,46,Month-to-month,Fiber optic,82.59,3799.14,Yes
+C01042,Male,64,Month-to-month,Fiber optic,84.49,5407.36,No
+C01043,Female,52,Month-to-month,DSL,64.22,3339.44,Yes
+C01044,Female,63,Two year,DSL,75.99,4787.37,No
+C01045,Male,60,One year,DSL,41.36,2481.6,No
+C01046,Female,49,Month-to-month,No,23.57,1154.93,No
+C01047,Female,5,One year,Fiber optic,106.83,534.15,No
+C01048,Male,17,Month-to-month,DSL,63.58,1080.86,No
+C01049,Female,58,Month-to-month,Fiber optic,87.54,5077.32,No
+C01050,Male,66,Month-to-month,No,22.27,1469.82,Yes
+C01051,Female,26,Month-to-month,Fiber optic,81.13,2109.38,Yes
+C01052,Male,21,Month-to-month,Fiber optic,106.71,2240.91,No
+C01053,Male,65,One year,DSL,76.1,4946.5,No
+C01054,Female,47,Two year,Fiber optic,107.67,5060.49,No
+C01055,Male,15,One year,Fiber optic,87.29,1309.35,No
+C01056,Male,28,Two year,DSL,60.28,1687.84,No
+C01057,Male,4,Month-to-month,Fiber optic,107.29,429.16,No
+C01058,Male,31,One year,Fiber optic,85.05,2636.55,No
+C01059,Female,25,Month-to-month,DSL,60.65,1516.25,Yes
+C01060,Male,22,Month-to-month,Fiber optic,97.52,2145.44,Yes
+C01061,Male,37,Two year,DSL,65.2,2412.4,No
+C01062,Male,36,Two year,Fiber optic,87.89,3164.04,No
+C01063,Female,16,Month-to-month,DSL,72.19,1155.04,No
+C01064,Female,52,Month-to-month,Fiber optic,100.87,5245.24,Yes
+C01065,Male,62,Month-to-month,DSL,72.74,4509.88,No
+C01066,Female,14,One year,No,24.05,336.7,Yes
+C01067,Male,45,One year,DSL,66.2,2979.0,No
+C01068,Male,29,Month-to-month,Fiber optic,76.46,2217.34,No
+C01069,Male,67,Month-to-month,Fiber optic,85.92,5756.64,Yes
+C01070,female ,48,One year,DSL,69.62,3341.76,No
+C01071,Female,69,One year,DSL,69.43,4790.67,No
+C01072,Female,2,Month-to-month,Fiber optic,88.36,176.72,Yes
+C01073,Female,71,Two year,Fiber optic,81.38,5777.98,No
+C01074,Male,13,One year,DSL,41.0,533.0,No
+C01075,Female,10,Month-to-month,Fiber optic,76.77,767.7,Yes
+C01076,Female,29,Two year,Fiber optic,89.74,2602.46,No
+C01077,Female,26,Month-to-month,DSL,61.82,1607.32,No
+C01078,Male,10,Two year,No,19.27,192.7,Yes
+C01079,Female,14,Month-to-month,Fiber optic,86.97,1217.58,No
+C01080,Male,55,Month-to-month,No,20.71,1139.05,Yes
+C01081,Female,26,Month-to-month,No,24.05,625.3,No
+C01082,Male,17,One year,Fiber optic,98.6,1676.2,Yes
+C01083,Male,12,Month-to-month,DSL,42.44,509.28,Yes
+C01084,Female,24,Month-to-month,Fiber optic,102.83,2467.92,Yes
+C01085,Female,25,One year,Fiber optic,76.1,1902.5,No
+C01086,Male,35,One year,No,27.09,,No
+C01087,Female,18,Month-to-month,Fiber optic,89.02,1602.36,No
+C01088,Female,38,Month-to-month,DSL,62.41,2371.58,No
+C01089,Female,10,Month-to-month,No,27.45,274.5,No
+C01090,Female,32,Month-to-month,DSL,57.42,1837.44,Yes
+C01091,Male,54,Month-to-month,Fiber optic,92.39,4989.06,Yes
+C01092,Female,24,Month-to-month,Fiber optic,82.42,1978.08,Yes
+C01093,Male,61,Month-to-month,Fiber optic,109.83,6699.63,Yes
+C01094,Male,58,Two year,DSL,75.0,4350.0,No
+C01095,Male,22,One year,No,26.46,582.12,Yes
+C01096,Female,35,Two year,No,18.17,635.95,No
+C01097,Male,46,Month-to-month,DSL,56.13,2581.98,No
+C01098,Male,56,Month-to-month,Fiber optic,94.34,5283.04,No
+C01099,Male,15,One year,Fiber optic,92.73,1390.95,No
+C01100,Male,40,Month-to-month,DSL,70.67,2826.8,Yes
+C01101,Male,39,Two year,No,19.91,776.49,No
+C01102,Female,35,Month-to-month,Fiber optic,82.62,2891.7,No
+C01103,Male,11,Month-to-month,DSL,53.95,593.45,Yes
+C01104,Female,49,Two year,Fiber optic,92.75,4544.75,No
+C01105,Female,64,One year,DSL,50.76,3248.64,No
+C01106,Female,23,Month-to-month,DSL,52.92,1217.16,No
+C01107,Male,1,One year,Fiber optic,89.02,89.02,Yes
+C01108,Male,2,Month-to-month,Fiber optic,94.66,189.32,No
+C01109,Male,43,Month-to-month,DSL,41.61,1789.23,Yes
+C01110,Male,51,One year,DSL,46.66,2379.66,No
+C01111,Female,17,One year,Fiber optic,83.33,1416.61,No
+C01112,Male,0,Month-to-month,DSL,46.88,,Yes
+C01113,Female,19,One year,DSL,54.97,1044.43,No
+C01114,Male,48,Two year,No,18.96,910.08,No
+C01115,Male,36,Month-to-month,No,21.94,789.84,Yes
+C01116,Male,30,One year,Fiber optic,83.59,2507.7,No
+C01117,Female,27,Month-to-month,Fiber optic,73.71,1990.17,Yes
+C01118,Male,53,Two year,Fiber optic,85.93,4554.29,No
+C01119,Female,1,Month-to-month,Fiber optic,75.15,75.15,Yes
+C01120,Female,54,Month-to-month,Fiber optic,95.36,5149.44,Yes
+C01121,Male,46,Two year,Fiber optic,77.15,3548.9,No
+C01122,Male,33,Two year,Fiber optic,102.51,3382.83,Yes
+C01123,Female,6,Month-to-month,No,21.37,128.22,Yes
+C01124,Female,2,Month-to-month,Fiber optic,81.91,163.82,No
+C01125,Male,12,Month-to-month,Fiber optic,75.79,909.48,Yes
+C01126,Male,67,Two year,DSL,53.06,3555.02,No
+C01127,Male,10,Two year,Fiber optic,95.47,954.7,Yes
+C01128,Male,14,Month-to-month,DSL,79.8,1117.2,No
+C01129,Male,55,Month-to-month,Fiber optic,97.55,5365.25,Yes
+C01130,Female,52,Month-to-month,Fiber optic,101.28,5266.56,No
+C01131,Female,41,Month-to-month,Fiber optic,94.46,3872.86,No
+C01132,Male,71,Month-to-month,Fiber optic,83.62,5937.02,No
+C01133,Female,49,Month-to-month,Fiber optic,71.29,3493.21,No
+C01134,Male,67,One year,Fiber optic,81.67,5471.89,Yes
+C01135,Male,53,One year,No,23.56,1248.68,No
+C01136,Female,15,Two year,Fiber optic,78.73,1180.95,No
+C01137,Female,27,Month-to-month,Fiber optic,93.97,2537.19,Yes
+C01138,Male,28,Month-to-month,No,26.26,735.28,No
+C01139,Female,42,Month-to-month,DSL,67.33,2827.86,No
+C01140,Female,28,One year,Fiber optic,94.8,2654.4,No
+C01141,Male,60,Month-to-month,DSL,40.91,2454.6,No
+C01142,Male,47,Month-to-month,DSL,58.89,2767.83,Yes
+C01143,Male,59,Month-to-month,DSL,57.75,3407.25,Yes
+C01144,Female,20,Two year,Fiber optic,98.88,1977.6,No
+C01145,Male,53,Month-to-month,No,25.16,1333.48,No
+C01146,Female,7,Two year,Fiber optic,85.94,601.58,No
+C01147,Female,18,Month-to-month,No,25.92,466.56,No
+C01148,Male,61,Month-to-month,Fiber optic,73.89,4507.29,No
+C01149,female ,56,Month-to-month,Fiber optic,88.02,4929.12,Yes
+C01150,Female,72,Two year,Fiber optic,81.65,5878.8,No
+C01151,Female,16,Month-to-month,Fiber optic,81.69,1307.04,Yes
+C01152,Female,46,Month-to-month,DSL,79.84,3672.64,No
+C01153,Male,64,One year,Fiber optic,84.97,5438.08,Yes
+C01154,Male,8,Month-to-month,Fiber optic,82.37,658.96,No
+C01155,Male,1,Month-to-month,No,23.24,23.24,Yes
+C01156,Male,42,Month-to-month,DSL,78.47,3295.74,No
+C01157,Female,31,Month-to-month,Fiber optic,99.58,3086.98,Yes
+C01158,Female,34,Two year,DSL,47.6,1618.4,No
+C01159,Male,61,Month-to-month,DSL,71.26,4346.86,No
+C01160,Male,12,Month-to-month,DSL,59.49,713.88,No
+C01161,Female,24,Month-to-month,DSL,70.22,1685.28,Yes
+C01162,Female,64,Month-to-month,DSL,65.81,4211.84,No
+C01163,Female,23,Month-to-month,DSL,78.97,1816.31,Yes
+C01164,Female,56,Month-to-month,Fiber optic,97.48,5458.88,Yes
+C01165,Male,67,Month-to-month,DSL,77.1,5165.7,No
+C01166,Female,20,Two year,DSL,78.27,1565.4,No
+C01167,Female,38,Month-to-month,Fiber optic,82.25,3125.5,Yes
+C01168,Male,51,Month-to-month,Fiber optic,86.35,4403.85,Yes
+C01169,Male,37,One year,No,21.82,807.34,No
+C01170,Male,35,Month-to-month,Fiber optic,79.73,2790.55,No
+C01171,Female,62,Month-to-month,Fiber optic,109.48,6787.76,Yes
+C01172,Male,60,Month-to-month,Fiber optic,99.99,5999.4,Yes
+C01173,Female,71,One year,Fiber optic,79.81,5666.51,No
+C01174,Male,8,Month-to-month,No,27.57,220.56,Yes
+C01175,Male,58,Month-to-month,Fiber optic,77.96,4521.68,No
+C01176,Female,50,Month-to-month,No,18.6,930.0,No
+C01177,Male,41,Two year,DSL,62.99,2582.59,No
+C01178,Female,11,Two year,DSL,66.01,726.11,Yes
+C01179,Female,19,Two year,DSL,65.91,1252.29,No
+C01180,Male,37,Month-to-month,Fiber optic,103.13,3815.81,Yes
+C01181,Male,68,One year,DSL,70.8,4814.4,No
+C01182,Male,39,Month-to-month,Fiber optic,71.05,2770.95,No
+C01183,female ,29,Month-to-month,DSL,46.53,1349.37,Yes
+C01184,Male,56,Two year,Fiber optic,107.92,6043.52,No
+C01185,Male,26,Month-to-month,DSL,44.99,1169.74,No
+C01186,Female,62,Month-to-month,DSL,79.81,4948.22,Yes
+C01187,Female,58,Month-to-month,Fiber optic,85.2,4941.6,Yes
+C01188,Female,38,Month-to-month,Fiber optic,98.05,3725.9,No
+C01189,Male,5,Two year,Fiber optic,79.96,399.8,Yes
+C01190,Male,37,Two year,Fiber optic,86.6,3204.2,No
+C01191,Male,20,Two year,Fiber optic,78.16,1563.2,No
+C01192,Male,60,Month-to-month,Fiber optic,104.88,6292.8,Yes
+C01193,Female,28,Month-to-month,Fiber optic,109.53,3066.84,No
+C01194,Female,0,One year,Fiber optic,88.78,,No
+C01195,Male,12,One year,DSL,74.08,888.96,No
+C01196,Female,12,Month-to-month,DSL,64.6,775.2,Yes
+C01197,Male,66,Two year,DSL,50.67,3344.22,No
+C01198,Male,4,Two year,DSL,65.28,261.12,No
+C01199,Female,50,Month-to-month,Fiber optic,92.88,4644.0,No
+C01200,Male,33,Month-to-month,DSL,51.17,1688.61,No
+C01201,Female,62,Two year,DSL,43.86,2719.32,No
+C01202,Female,69,Month-to-month,Fiber optic,79.09,5457.21,No
+C01203,Male,10,Month-to-month,No,26.2,262.0,No
+C01204,Male,2,Month-to-month,Fiber optic,99.78,199.56,Yes
+C01205,Male,29,Month-to-month,DSL,46.67,1353.43,No
+C01206,Female,19,One year,DSL,56.96,1082.24,Yes
+C01207,Female,53,Two year,No,27.38,1451.14,Yes
+C01208,Male,8,One year,Fiber optic,86.42,691.36,No
+C01209,Female,53,Month-to-month,Fiber optic,77.73,4119.69,No
+C01210,Male,19,One year,Fiber optic,75.7,1438.3,No
+C01211,Female,29,One year,DSL,44.99,1304.71,No
+C01212,Female,5,Two year,Fiber optic,105.64,528.2,No
+C01213,Female,13,Month-to-month,Fiber optic,99.27,1290.51,Yes
+C01214,Female,53,Two year,Fiber optic,74.21,3933.13,No
+C01215,Female,45,Two year,Fiber optic,74.05,3332.25,No
+C01216,Male,62,Two year,DSL,55.03,3411.86,No
+C01217,Female,12,Two year,DSL,70.56,846.72,No
+C01218,Female,5,One year,Fiber optic,101.53,507.65,No
+C01219,Female,72,Month-to-month,Fiber optic,95.22,6855.84,Yes
+C01220,Female,44,Month-to-month,Fiber optic,108.62,4779.28,Yes
+C01221,Female,71,Month-to-month,DSL,52.88,3754.48,Yes
+C01222,Female,68,Month-to-month,DSL,49.1,3338.8,Yes
+C01223,Female,23,Month-to-month,DSL,74.24,1707.52,Yes
+C01224,Male,41,Two year,Fiber optic,77.59,3181.19,No
+C01225,Female,25,One year,Fiber optic,98.47,2461.75,No
+C01226,Male,49,Month-to-month,Fiber optic,108.24,5303.76,Yes
+C01227,Male,5,Month-to-month,Fiber optic,76.2,381.0,Yes
+C01228,Male,27,Month-to-month,Fiber optic,81.87,2210.49,No
+C01229,Female,51,Two year,DSL,79.17,4037.67,No
+C01230,Male,30,Month-to-month,Fiber optic,84.28,2528.4,No
+C01231,Male,12,One year,No,22.76,273.12,No
+C01232,Female,70,One year,No,26.37,1845.9,No
+C01233,Female,2,Two year,DSL,42.3,84.6,No
+C01234,Male,72,One year,Fiber optic,105.86,7621.92,No
+C01235,Female,57,Month-to-month,Fiber optic,97.89,5579.73,No
+C01236,Male,40,Month-to-month,No,25.54,1021.6,No
+C01237,Female,20,Month-to-month,DSL,64.06,1281.2,Yes
+C01238,Male,12,Month-to-month,No,21.87,262.44,No
+C01239,Male,39,Month-to-month,Fiber optic,98.29,3833.31,Yes
+C01240,Male,10,One year,Fiber optic,100.07,1000.7,No
+C01241,Female,0,Month-to-month,No,21.85,,Yes
+C01242,Male,24,Two year,DSL,61.41,1473.84,No
+C01243,Male,56,One year,DSL,47.1,2637.6,No
+C01244,Male,15,Two year,No,21.49,322.35,No
+C01245,Male,43,One year,No,21.89,941.27,No
+C01246,Female,30,Month-to-month,No,18.42,552.6,Yes
+C01247,Female,12,Two year,No,27.12,325.44,No
+C01248,Male,36,One year,Fiber optic,87.92,3165.12,No
+C01249,Male,41,Month-to-month,DSL,52.24,2141.84,No
+C01250,Male,11,Month-to-month,Fiber optic,93.5,1028.5,No
+C01251,Male,24,Month-to-month,Fiber optic,91.51,2196.24,Yes
+C01252,Male,5,One year,No,26.92,134.6,No
+C01253,Female,1,One year,Fiber optic,85.26,85.26,Yes
+C01254,Female,29,Two year,Fiber optic,103.51,3001.79,No
+C01255,Female,39,One year,Fiber optic,105.15,4100.85,No
+C01256,Female,24,Two year,No,24.27,582.48,No
+C01257,Female,9,One year,DSL,76.09,684.81,Yes
+C01258,Male,50,One year,Fiber optic,81.46,4073.0,No
+C01259,Female,63,One year,Fiber optic,90.73,5715.99,Yes
+C01260,Male,8,One year,Fiber optic,94.61,756.88,No
+C01261,Male,5,One year,DSL,53.65,268.25,No
+C01262,female ,48,Month-to-month,Fiber optic,81.67,3920.16,Yes
+C01263,Male,31,Month-to-month,DSL,46.44,1439.64,Yes
+C01264,Male,21,Month-to-month,DSL,41.54,,No
+C01265,Female,72,Two year,Fiber optic,78.98,5686.56,Yes
+C01266,Female,36,One year,DSL,76.41,2750.76,No
+C01267,Female,58,Two year,DSL,45.78,2655.24,No
+C01268,Female,2,Month-to-month,Fiber optic,81.99,163.98,No
+C01269,Female,26,One year,No,25.33,658.58,No
+C01270,Female,17,One year,DSL,48.68,827.56,No
+C01271,Female,52,Month-to-month,Fiber optic,82.28,4278.56,No
+C01272,Male,70,Month-to-month,No,22.32,1562.4,No
+C01273,Male,34,One year,No,24.41,829.94,No
+C01274,Male,16,Month-to-month,DSL,64.41,1030.56,No
+C01275,Female,10,Two year,Fiber optic,106.81,1068.1,Yes
+C01276,Female,27,Month-to-month,Fiber optic,72.64,1961.28,No
+C01277,Female,12,Month-to-month,No,19.63,235.56,Yes
+C01278,Female,60,One year,DSL,73.92,4435.2,No
+C01279,Female,48,Month-to-month,DSL,70.69,3393.12,No
+C01280,Male,2,Month-to-month,No,26.86,53.72,No
+C01281,Female,50,One year,No,27.6,1380.0,No
+C01282,Female,10,Two year,Fiber optic,109.34,1093.4,No
+C01283,Female,35,Month-to-month,No,21.19,741.65,Yes
+C01284,Male,43,Two year,Fiber optic,100.0,4300.0,Yes
+C01285,Female,1,Two year,DSL,55.23,55.23,No
+C01286,Male,65,Month-to-month,No,21.42,1392.3,No
+C01287,Male,57,Month-to-month,No,21.19,1207.83,No
+C01288,Male,9,Month-to-month,Fiber optic,72.6,653.4,Yes
+C01289,Male,9,Month-to-month,Fiber optic,95.05,855.45,No
+C01290,Male,17,Month-to-month,Fiber optic,99.84,,No
+C01291,Male,49,One year,Fiber optic,91.17,4467.33,No
+C01292,Male,7,One year,Fiber optic,90.3,632.1,Yes
+C01293,Female,9,One year,Fiber optic,103.94,935.46,No
+C01294,Female,36,Month-to-month,Fiber optic,80.04,2881.44,Yes
+C01295,female ,7,Month-to-month,Fiber optic,83.77,586.39,No
+C01296,Female,11,One year,Fiber optic,100.86,1109.46,No
+C01297,Male,45,Month-to-month,DSL,59.99,2699.55,Yes
+C01298,Female,45,Month-to-month,Fiber optic,105.2,4734.0,No
+C01299,Female,49,Month-to-month,Fiber optic,70.98,3478.02,No
+C01300,male ,22,Month-to-month,Fiber optic,107.84,2372.48,No
+C01301,Female,38,Month-to-month,No,19.9,756.2,No
+C01302,Female,7,Month-to-month,Fiber optic,74.24,519.68,No
+C01303,Male,1,Month-to-month,No,21.11,21.11,No
+C01304,Female,47,Month-to-month,No,27.7,1301.9,Yes
+C01305,Female,29,Two year,No,27.02,783.58,No
+C01306,Male,24,Month-to-month,No,23.72,569.28,No
+C01307,Male,72,Month-to-month,DSL,60.44,4351.68,No
+C01308,Male,34,Month-to-month,Fiber optic,85.58,2909.72,No
+C01309,Female,0,Month-to-month,Fiber optic,102.99,,Yes
+C01310,Male,68,Month-to-month,Fiber optic,102.43,6965.24,No
+C01311,Male,64,Month-to-month,Fiber optic,101.63,6504.32,Yes
+C01312,Female,53,Month-to-month,Fiber optic,88.6,4695.8,No
+C01313,Male,35,Month-to-month,DSL,64.26,2249.1,No
+C01314,Female,70,Two year,DSL,73.27,5128.9,No
+C01315,Male,4,Month-to-month,DSL,70.26,281.04,No
+C01316,Female,17,Two year,Fiber optic,90.91,1545.47,No
+C01317,Male,8,Month-to-month,DSL,60.99,487.92,Yes
+C01318,Male,14,Month-to-month,DSL,49.1,687.4,No
+C01319,female ,29,Month-to-month,No,21.19,614.51,No
+C01320,Male,63,One year,Fiber optic,98.59,6211.17,No
+C01321,Female,10,Month-to-month,DSL,75.94,759.4,Yes
+C01322,Male,49,Month-to-month,Fiber optic,78.06,3824.94,Yes
+C01323,Male,57,Month-to-month,DSL,60.47,3446.79,Yes
+C01324,Female,25,Two year,DSL,51.94,1298.5,No
+C01325,Male,29,Month-to-month,DSL,50.09,1452.61,Yes
+C01326,Female,49,Month-to-month,DSL,55.63,2725.87,No
+C01327,Female,31,One year,Fiber optic,74.29,2302.99,Yes
+C01328,Female,48,Month-to-month,DSL,43.89,2106.72,No
+C01329,Male,2,Month-to-month,Fiber optic,71.4,142.8,Yes
+C01330,Female,3,One year,No,19.13,57.39,No
+C01331,Female,61,One year,Fiber optic,97.67,5957.87,No
+C01332,Female,1,Month-to-month,DSL,42.52,42.52,Yes
+C01333,Female,34,Month-to-month,No,26.1,887.4,No
+C01334,Male,29,One year,DSL,51.46,1492.34,No
+C01335,Female,70,Two year,DSL,65.57,4589.9,No
+C01336,Female,63,Month-to-month,DSL,78.46,4942.98,Yes
+C01337,Female,69,Month-to-month,No,23.06,1591.14,No
+C01338,Female,20,Two year,No,25.92,518.4,No
+C01339,Male,69,Two year,Fiber optic,74.15,5116.35,No
+C01340,Female,62,Two year,Fiber optic,99.27,6154.74,No
+C01341,Male,52,Month-to-month,DSL,49.03,2549.56,Yes
+C01342,Female,64,Two year,DSL,76.63,4904.32,No
+C01343,Male,12,Month-to-month,No,20.96,251.52,Yes
+C01344,Male,15,Month-to-month,Fiber optic,84.3,1264.5,Yes
+C01345,Female,61,One year,DSL,67.16,4096.76,No
+C01346,Female,49,Two year,DSL,56.91,2788.59,No
+C01347,Male,62,Month-to-month,DSL,50.09,3105.58,Yes
+C01348,Female,30,One year,DSL,52.91,1587.3,No
+C01349,Male,3,One year,No,22.63,67.89,No
+C01350,Male,66,Month-to-month,DSL,51.74,3414.84,Yes
+C01351,Female,9,Two year,Fiber optic,89.45,805.05,No
+C01352,Male,43,Month-to-month,No,25.14,1081.02,No
+C01353,Female,72,Month-to-month,Fiber optic,89.85,6469.2,No
+C01354,Female,60,Month-to-month,Fiber optic,87.45,5247.0,Yes
+C01355,Female,31,Month-to-month,No,19.62,608.22,No
+C01356,Male,71,Month-to-month,Fiber optic,72.67,5159.57,Yes
+C01357,Male,50,Month-to-month,Fiber optic,72.4,3620.0,No
+C01358,Male,40,Two year,No,19.89,795.6,No
+C01359,Female,69,One year,No,26.58,1834.02,No
+C01360,Female,72,Two year,Fiber optic,95.08,6845.76,No
+C01361,Male,41,Month-to-month,DSL,66.87,2741.67,No
+C01362,Male,65,Month-to-month,No,19.57,1272.05,No
+C01363,Female,8,Month-to-month,DSL,71.08,568.64,Yes
+C01364,Female,43,Two year,Fiber optic,91.41,3930.63,No
+C01365,Female,71,Two year,No,23.74,1685.54,No
+C01366,Female,8,Month-to-month,Fiber optic,80.73,645.84,Yes
+C01367,Male,44,One year,No,24.76,1089.44,No
+C01368,Male,17,Two year,No,24.86,422.62,No
+C01369,Female,22,One year,Fiber optic,98.91,2176.02,No
+C01370,Female,63,One year,Fiber optic,85.67,5397.21,No
+C01371,Female,48,Month-to-month,No,19.89,954.72,No
+C01372,Male,35,One year,DSL,50.63,1772.05,No
+C01373,Male,15,Month-to-month,Fiber optic,74.92,1123.8,Yes
+C01374,Female,12,Month-to-month,No,26.91,,No
+C01375,Male,36,One year,Fiber optic,79.22,2851.92,No
+C01376,Male,40,One year,DSL,78.66,3146.4,No
+C01377,Male,34,One year,No,22.06,750.04,No
+C01378,Male,0,Month-to-month,Fiber optic,82.34,,Yes
+C01379,Female,52,Two year,DSL,69.57,3617.64,No
+C01380,Male,55,One year,DSL,52.88,2908.4,No
+C01381,Male,48,One year,Fiber optic,86.16,4135.68,No
+C01382,Female,3,Two year,DSL,65.82,197.46,No
+C01383,Female,55,Month-to-month,DSL,43.58,2396.9,Yes
+C01384,Male,66,Month-to-month,DSL,73.84,4873.44,No
+C01385,Female,70,Month-to-month,Fiber optic,73.17,5121.9,Yes
+C01386,Male,52,Month-to-month,Fiber optic,90.82,4722.64,Yes
+C01387,Male,54,Month-to-month,No,19.95,1077.3,No
+C01388,Male,68,Two year,Fiber optic,88.5,6018.0,No
+C01389,Male,21,Month-to-month,DSL,40.83,857.43,Yes
+C01390,Male,30,Two year,No,20.79,623.7,No
+C01391,Female,5,Month-to-month,Fiber optic,85.1,425.5,No
+C01392,Female,67,One year,DSL,60.79,4072.93,No
+C01393,Female,52,Month-to-month,Fiber optic,104.32,5424.64,Yes
+C01394,Male,48,Two year,Fiber optic,84.94,4077.12,Yes
+C01395,Female,17,One year,DSL,49.78,846.26,No
+C01396,Male,47,One year,No,18.51,869.97,No
+C01397,Female,59,Month-to-month,No,18.78,1108.02,Yes
+C01398,Female,61,Two year,Fiber optic,83.26,5078.86,Yes
+C01399,Female,66,Month-to-month,Fiber optic,87.93,5803.38,Yes
+C01400,Male,15,Month-to-month,No,23.14,347.1,No
+C01401,Male,48,Month-to-month,Fiber optic,98.57,4731.36,Yes
+C01402,Male,50,Month-to-month,Fiber optic,71.76,3588.0,Yes
+C01403,Female,26,One year,Fiber optic,72.65,1888.9,No
+C01404,Female,63,Month-to-month,Fiber optic,96.78,6097.14,No
+C01405,Female,71,Month-to-month,DSL,69.68,4947.28,Yes
+C01406,Female,31,One year,Fiber optic,70.89,2197.59,No
+C01407,Male,32,One year,Fiber optic,75.92,2429.44,No
+C01408,Female,64,One year,Fiber optic,99.7,6380.8,Yes
+C01409,Female,40,One year,No,22.32,892.8,No
+C01410,Male,30,Month-to-month,DSL,77.11,2313.3,Yes
+C01411,Male,21,One year,Fiber optic,93.92,1972.32,Yes
+C01412,Male,11,Month-to-month,No,19.52,214.72,Yes
+C01413,Female,46,Two year,DSL,68.0,3128.0,No
+C01414,Female,10,Month-to-month,No,19.92,199.2,Yes
+C01415,Male,67,One year,Fiber optic,94.51,6332.17,No
+C01416,Female,36,Month-to-month,Fiber optic,104.09,3747.24,No
+C01417,Female,51,One year,Fiber optic,107.22,5468.22,No
+C01418,Female,10,Month-to-month,Fiber optic,105.01,1050.1,Yes
+C01419,Female,30,One year,DSL,44.9,1347.0,No
+C01420,Female,60,Month-to-month,DSL,55.63,3337.8,Yes
+C01421,Female,59,Two year,DSL,68.37,4033.83,No
+C01422,Female,72,Two year,No,19.64,1414.08,No
+C01423,Male,30,Two year,DSL,51.11,1533.3,No
+C01424,Female,47,One year,Fiber optic,74.18,3486.46,No
+C01425,Female,25,Two year,Fiber optic,107.99,2699.75,No
+C01426,Male,52,Month-to-month,DSL,42.51,2210.52,No
+C01427,Female,28,Two year,Fiber optic,82.01,2296.28,No
+C01428,Female,29,Month-to-month,Fiber optic,108.08,3134.32,Yes
+C01429,Male,53,Two year,Fiber optic,104.74,5551.22,No
+C01430,Female,68,One year,DSL,44.63,3034.84,No
+C01431,Female,1,One year,DSL,65.87,65.87,Yes
+C01432,Female,32,Month-to-month,Fiber optic,106.24,3399.68,Yes
+C01433,Female,8,One year,Fiber optic,76.22,609.76,No
+C01434,Female,57,Month-to-month,Fiber optic,90.02,5131.14,No
+C01435,Male,11,Month-to-month,Fiber optic,85.52,940.72,No
+C01436,Male,43,Month-to-month,Fiber optic,102.61,4412.23,No
+C01437,Male,55,Month-to-month,Fiber optic,90.5,4977.5,Yes
+C01438,male ,63,One year,DSL,52.89,3332.07,No
+C01439,Male,47,Month-to-month,DSL,73.5,3454.5,No
+C01440,Male,14,One year,DSL,62.14,869.96,No
+C01441,Male,31,One year,Fiber optic,102.89,3189.59,Yes
+C01442,Female,19,Two year,Fiber optic,103.99,1975.81,No
+C01443,Female,36,Month-to-month,Fiber optic,98.47,3544.92,No
+C01444,Female,42,Two year,Fiber optic,74.95,3147.9,Yes
+C01445,Female,69,One year,No,27.35,1887.15,No
+C01446,Male,5,Month-to-month,Fiber optic,105.12,525.6,No
+C01447,Male,13,One year,No,22.06,286.78,No
+C01448,Male,72,Month-to-month,DSL,72.49,5219.28,No
+C01449,Female,66,Month-to-month,No,26.42,1743.72,No
+C01450,Female,24,One year,No,27.74,665.76,No
+C01451,Female,15,Two year,DSL,64.21,963.15,No
+C01452,Male,15,One year,No,20.31,304.65,No
+C01453,Female,27,Month-to-month,Fiber optic,74.5,2011.5,Yes
+C01454,Female,18,Month-to-month,Fiber optic,95.92,1726.56,No
+C01455,Female,18,Month-to-month,Fiber optic,84.13,1514.34,No
+C01456,Female,55,Month-to-month,DSL,75.56,4155.8,No
+C01457,Female,36,Month-to-month,Fiber optic,87.05,3133.8,No
+C01458,male ,25,Month-to-month,DSL,59.07,1476.75,Yes
+C01459,Female,62,Month-to-month,Fiber optic,109.46,6786.52,Yes
+C01460,Male,34,One year,No,22.04,749.36,Yes
+C01461,Male,31,Month-to-month,DSL,62.24,1929.44,No
+C01462,female ,0,Two year,Fiber optic,70.78,,No
+C01463,Female,13,Month-to-month,DSL,56.99,740.87,Yes
+C01464,Female,72,Two year,DSL,58.87,4238.64,No
+C01465,Male,68,One year,Fiber optic,79.1,5378.8,Yes
+C01466,Male,26,Two year,DSL,69.54,1808.04,No
+C01467,Female,47,Month-to-month,Fiber optic,80.26,3772.22,No
+C01468,Male,30,Month-to-month,DSL,50.01,1500.3,No
+C01469,Female,69,One year,Fiber optic,100.29,6920.01,No
+C01470,Female,64,Month-to-month,DSL,51.11,3271.04,Yes
+C01471,Male,12,Month-to-month,No,19.93,239.16,No
+C01472,Male,26,Month-to-month,Fiber optic,81.8,2126.8,No
+C01473,Male,38,One year,No,26.34,1000.92,No
+C01474,Male,53,Month-to-month,Fiber optic,100.58,5330.74,Yes
+C01475,Female,71,Month-to-month,No,23.92,1698.32,No
+C01476,Female,68,Month-to-month,DSL,57.96,3941.28,No
+C01477,Male,2,Month-to-month,Fiber optic,81.82,163.64,Yes
+C01478,Male,68,Month-to-month,No,27.09,1842.12,No
+C01479,Male,29,Month-to-month,DSL,42.03,1218.87,No
+C01480,Male,33,Month-to-month,Fiber optic,91.96,3034.68,No
+C01481,Female,11,Month-to-month,DSL,42.86,471.46,No
+C01482,Male,43,One year,Fiber optic,100.62,4326.66,No
+C01483,Female,10,Month-to-month,Fiber optic,77.62,776.2,No
+C01484,Female,3,One year,DSL,52.51,157.53,No
+C01485,Male,10,Month-to-month,DSL,66.73,667.3,Yes
+C01486,Male,36,Two year,DSL,52.56,1892.16,No
+C01487,Male,33,Month-to-month,No,18.89,623.37,No
+C01488,Female,30,One year,Fiber optic,101.91,3057.3,No
+C01489,Female,48,Two year,DSL,41.58,1995.84,No
+C01490,Male,2,Two year,DSL,78.12,156.24,No
+C01491,Female,15,Month-to-month,No,26.9,403.5,No
+C01492,Male,22,Month-to-month,DSL,75.22,1654.84,Yes
+C01493,Female,34,Month-to-month,Fiber optic,96.92,3295.28,No
+C01494,Male,31,Month-to-month,No,25.22,781.82,No
+C01495,Female,10,One year,DSL,55.61,556.1,No
+C01496,Male,5,Two year,Fiber optic,101.55,507.75,No
+C01497,Male,2,Two year,DSL,52.31,104.62,No
+C01498,Male,47,One year,Fiber optic,97.9,4601.3,No
+C01499,Male,7,Two year,DSL,51.59,361.13,No
+C01500,Male,45,Month-to-month,Fiber optic,91.05,4097.25,Yes
+C01501,Male,58,Month-to-month,DSL,71.49,4146.42,No
+C01502,Male,27,Month-to-month,Fiber optic,95.76,2585.52,Yes
+C01503,male ,64,Two year,DSL,79.66,5098.24,No
+C01504,Male,3,Month-to-month,No,25.79,77.37,Yes
+C01505,Female,60,Month-to-month,DSL,69.17,4150.2,No
+C01506,Male,27,Two year,Fiber optic,94.39,2548.53,Yes
+C01507,Male,36,One year,Fiber optic,81.69,2940.84,No
+C01508,Female,21,Month-to-month,No,24.02,504.42,Yes
+C01509,Male,11,Month-to-month,Fiber optic,71.46,786.06,Yes
+C01510,Male,43,One year,Fiber optic,107.42,4619.06,No
+C01511,Female,2,Month-to-month,No,18.55,37.1,No
+C01512,Male,3,Month-to-month,Fiber optic,97.4,292.2,Yes
+C01513,Female,6,Month-to-month,No,23.72,142.32,Yes
+C01514,Female,18,One year,DSL,73.26,1318.68,No
+C01515,Male,67,Month-to-month,No,20.37,1364.79,No
+C01516,Male,47,Month-to-month,DSL,44.1,2072.7,No
+C01517,Male,8,Two year,No,18.16,145.28,No
+C01518,Female,53,One year,DSL,55.03,2916.59,No
+C01519,Male,18,Month-to-month,DSL,55.36,996.48,Yes
+C01520,Male,39,One year,DSL,74.27,2896.53,No
+C01521,Female,55,Month-to-month,Fiber optic,92.39,5081.45,No
+C01522,Male,58,One year,DSL,41.22,2390.76,No
+C01523,Female,46,Month-to-month,DSL,60.81,2797.26,No
+C01524,Male,52,Two year,No,24.95,1297.4,No
+C01525,Female,69,One year,DSL,50.64,3494.16,No
+C01526,Male,27,Two year,Fiber optic,89.28,2410.56,No
+C01527,Male,43,Month-to-month,No,19.92,856.56,Yes
+C01528,male ,65,One year,Fiber optic,105.96,6887.4,Yes
+C01529,Female,55,Two year,DSL,55.57,3056.35,No
+C01530,Male,24,Month-to-month,No,26.54,636.96,Yes
+C01531,Male,37,Month-to-month,DSL,69.51,2571.87,No
+C01532,Female,52,Two year,DSL,54.73,2845.96,No
+C01533,Male,20,Month-to-month,Fiber optic,107.72,2154.4,No
+C01534,Male,71,Month-to-month,DSL,59.68,4237.28,No
+C01535,Male,8,One year,DSL,55.89,447.12,No
+C01536,Female,11,Month-to-month,No,25.15,276.65,Yes
+C01537,male ,10,Month-to-month,DSL,79.84,798.4,No
+C01538,Female,54,Month-to-month,Fiber optic,90.53,4888.62,No
+C01539,Female,57,Month-to-month,Fiber optic,96.72,5513.04,Yes
+C01540,Male,37,Two year,DSL,43.78,1619.86,No
+C01541,Male,50,Two year,DSL,45.67,2283.5,No
+C01542,Male,20,Month-to-month,DSL,75.77,1515.4,No
+C01543,Male,53,Two year,Fiber optic,91.85,4868.05,No
+C01544,Female,29,Two year,No,26.48,767.92,No
+C01545,Male,57,Month-to-month,No,23.89,1361.73,No
+C01546,Male,51,One year,No,23.18,1182.18,No
+C01547,Male,69,Month-to-month,Fiber optic,96.36,6648.84,Yes
+C01548,Male,46,One year,Fiber optic,83.4,3836.4,No
+C01549,Male,22,Month-to-month,Fiber optic,92.82,2042.04,Yes
+C01550,Male,34,Month-to-month,Fiber optic,94.94,3227.96,No
+C01551,Female,42,Month-to-month,DSL,67.67,2842.14,No
+C01552,Male,16,Month-to-month,Fiber optic,94.22,1507.52,No
+C01553,Male,69,Month-to-month,DSL,70.05,4833.45,No
+C01554,Female,57,Month-to-month,Fiber optic,77.84,4436.88,Yes
+C01555,Female,8,Month-to-month,DSL,58.46,467.68,Yes
+C01556,Female,19,One year,No,19.96,379.24,No
+C01557,Female,23,Month-to-month,DSL,54.75,1259.25,No
+C01558,Female,42,Month-to-month,DSL,41.23,1731.66,Yes
+C01559,Female,23,Month-to-month,No,19.96,459.08,Yes
+C01560,Male,17,Month-to-month,DSL,73.87,1255.79,No
+C01561,Female,13,Two year,Fiber optic,76.58,995.54,No
+C01562,Male,22,Two year,No,23.75,522.5,No
+C01563,Male,47,One year,Fiber optic,104.42,4907.74,No
+C01564,Female,33,Month-to-month,No,18.16,599.28,Yes
+C01565,Male,24,Month-to-month,Fiber optic,94.93,2278.32,No
+C01566,Female,21,One year,Fiber optic,90.86,1908.06,No
+C01567,Male,41,Month-to-month,Fiber optic,74.3,3046.3,Yes
+C01568,Male,67,Month-to-month,Fiber optic,101.95,6830.65,Yes
+C01569,Male,13,One year,Fiber optic,100.79,1310.27,Yes
+C01570,Female,71,Month-to-month,Fiber optic,99.3,7050.3,Yes
+C01571,Female,42,Two year,DSL,71.03,2983.26,No
+C01572,Female,56,Month-to-month,Fiber optic,104.5,5852.0,No
+C01573,Male,54,Month-to-month,No,25.13,1357.02,No
+C01574,Male,15,One year,No,21.32,319.8,No
+C01575,Male,47,Two year,DSL,75.14,3531.58,No
+C01576,Male,8,Two year,Fiber optic,82.96,663.68,No
+C01577,Female,36,Month-to-month,No,23.86,858.96,No
+C01578,Male,28,One year,Fiber optic,105.95,2966.6,No
+C01579,Male,21,Two year,No,18.7,392.7,No
+C01580,Male,8,Month-to-month,Fiber optic,94.26,754.08,No
+C01581,Male,11,Month-to-month,DSL,59.58,655.38,No
+C01582,Female,11,Month-to-month,DSL,47.23,519.53,Yes
+C01583,Female,17,Month-to-month,Fiber optic,104.51,1776.67,No
+C01584,Female,30,One year,DSL,61.97,1859.1,No
+C01585,Male,27,Month-to-month,Fiber optic,101.49,2740.23,No
+C01586,Female,72,Month-to-month,No,19.71,1419.12,Yes
+C01587,Male,38,One year,Fiber optic,92.03,3497.14,No
+C01588,Female,69,Two year,Fiber optic,92.24,6364.56,No
+C01589,Female,37,Two year,Fiber optic,70.78,2618.86,No
+C01590,Female,23,One year,No,23.82,547.86,Yes
+C01591,Female,31,Month-to-month,DSL,70.39,2182.09,No
+C01592,Female,66,Two year,Fiber optic,75.97,5014.02,Yes
+C01593,Female,6,One year,DSL,75.33,451.98,No
+C01594,Female,72,Month-to-month,Fiber optic,97.34,7008.48,No
+C01595,Male,50,One year,No,25.9,1295.0,No
+C01596,Male,49,Month-to-month,DSL,74.21,3636.29,Yes
+C01597,Female,11,Two year,Fiber optic,75.97,835.67,No
+C01598,Male,25,Month-to-month,DSL,69.4,1735.0,No
+C01599,Male,10,Two year,Fiber optic,93.74,937.4,Yes
+C01600,Male,20,Month-to-month,Fiber optic,97.47,1949.4,No
+C01601,Male,11,One year,Fiber optic,85.3,938.3,Yes
+C01602,Male,67,One year,DSL,47.92,3210.64,No
+C01603,Male,68,Month-to-month,Fiber optic,77.15,5246.2,Yes
+C01604,Male,12,Month-to-month,Fiber optic,70.91,850.92,No
+C01605,Female,17,Month-to-month,Fiber optic,81.47,1384.99,No
+C01606,Female,48,Month-to-month,No,24.55,1178.4,No
+C01607,Female,63,One year,No,22.54,1420.02,No
+C01608,male ,49,Month-to-month,Fiber optic,106.96,5241.04,No
+C01609,Male,6,Two year,Fiber optic,84.47,506.82,No
+C01610,Male,10,One year,Fiber optic,104.48,1044.8,Yes
+C01611,Male,20,Month-to-month,No,20.22,404.4,No
+C01612,Female,46,Month-to-month,No,27.14,1248.44,No
+C01613,Female,44,Month-to-month,Fiber optic,87.01,3828.44,No
+C01614,Female,5,Month-to-month,DSL,71.89,359.45,Yes
+C01615,Male,51,Month-to-month,Fiber optic,107.73,5494.23,Yes
+C01616,Male,57,One year,Fiber optic,93.71,5341.47,No
+C01617,Female,57,Month-to-month,Fiber optic,72.16,4113.12,No
+C01618,Female,35,Month-to-month,DSL,56.02,1960.7,Yes
+C01619,Male,67,Month-to-month,DSL,68.14,4565.38,No
+C01620,Female,25,Two year,DSL,72.39,1809.75,No
+C01621,Female,45,Month-to-month,DSL,73.23,3295.35,No
+C01622,Female,39,Month-to-month,No,18.68,728.52,Yes
+C01623,Female,32,Month-to-month,Fiber optic,99.96,3198.72,No
+C01624,Female,8,Month-to-month,Fiber optic,76.88,615.04,Yes
+C01625,Female,67,Month-to-month,No,19.99,1339.33,No
+C01626,Female,37,One year,Fiber optic,106.32,3933.84,No
+C01627,Female,29,Month-to-month,No,20.11,583.19,No
+C01628,male ,57,Two year,No,20.64,1176.48,No
+C01629,Male,65,Month-to-month,DSL,73.77,4795.05,No
+C01630,Female,33,One year,Fiber optic,107.24,3538.92,No
+C01631,Male,10,Two year,No,23.38,233.8,No
+C01632,Female,69,Two year,No,19.38,1337.22,No
+C01633,Male,29,One year,DSL,60.27,1747.83,Yes
+C01634,Female,60,Month-to-month,Fiber optic,96.66,5799.6,Yes
+C01635,Female,10,Month-to-month,No,26.17,261.7,Yes
+C01636,Male,59,Month-to-month,DSL,77.73,4586.07,No
+C01637,Male,29,One year,DSL,71.62,2076.98,No
+C01638,Female,31,One year,Fiber optic,81.36,2522.16,No
+C01639,Female,58,One year,DSL,66.35,3848.3,No
+C01640,Female,48,Month-to-month,Fiber optic,79.95,3837.6,Yes
+C01641,Female,19,Month-to-month,DSL,45.69,868.11,Yes
+C01642,Male,0,Month-to-month,DSL,71.57,,No
+C01643,Male,17,Two year,No,27.88,473.96,No
+C01644,Male,8,One year,Fiber optic,72.95,583.6,No
+C01645,Male,20,One year,No,19.08,381.6,No
+C01646,Male,5,Two year,No,22.01,110.05,No
+C01647,Female,38,Two year,DSL,64.65,2456.7,No
+C01648,Male,53,Two year,Fiber optic,72.53,3844.09,No
+C01649,Male,69,One year,DSL,78.26,5399.94,No
+C01650,Female,34,Month-to-month,Fiber optic,103.91,3532.94,Yes
+C01651,Female,69,Two year,Fiber optic,96.53,6660.57,No
+C01652,Male,72,Month-to-month,Fiber optic,105.7,7610.4,Yes
+C01653,Male,23,One year,Fiber optic,97.5,2242.5,No
+C01654,Female,10,Month-to-month,Fiber optic,99.13,991.3,No
+C01655,Female,52,Month-to-month,No,23.79,1237.08,Yes
+C01656,Female,38,Month-to-month,No,20.5,779.0,Yes
+C01657,Female,71,Month-to-month,DSL,56.42,4005.82,No
+C01658,Female,62,Two year,DSL,75.7,4693.4,No
+C01659,Female,64,Month-to-month,No,26.57,1700.48,No
+C01660,Female,23,Two year,DSL,51.57,1186.11,No
+C01661,Female,54,Month-to-month,Fiber optic,77.47,4183.38,No
+C01662,Female,60,Month-to-month,Fiber optic,75.37,4522.2,Yes
+C01663,male ,47,Month-to-month,No,20.51,963.97,No
+C01664,Male,68,Two year,Fiber optic,88.98,6050.64,No
+C01665,Female,45,Month-to-month,Fiber optic,101.42,4563.9,Yes
+C01666,Female,54,Two year,Fiber optic,99.22,5357.88,No
+C01667,Female,49,Month-to-month,No,21.5,1053.5,No
+C01668,Female,16,Month-to-month,Fiber optic,92.3,1476.8,No
+C01669,Male,54,One year,Fiber optic,96.11,5189.94,No
+C01670,Female,19,Two year,No,23.37,444.03,No
+C01671,Male,10,One year,DSL,55.93,559.3,No
+C01672,Male,71,Month-to-month,DSL,72.79,5168.09,Yes
+C01673,Male,49,Month-to-month,No,25.15,1232.35,Yes
+C01674,Male,18,Month-to-month,Fiber optic,105.75,1903.5,Yes
+C01675,Female,50,One year,Fiber optic,90.21,4510.5,No
+C01676,Male,46,Two year,Fiber optic,87.1,4006.6,No
+C01677,Female,57,One year,DSL,40.62,2315.34,No
+C01678,Female,18,One year,DSL,60.5,1089.0,No
+C01679,Male,19,Month-to-month,No,21.06,400.14,No
+C01680,Female,57,Month-to-month,DSL,49.3,2810.1,No
+C01681,Male,16,Month-to-month,No,23.92,382.72,Yes
+C01682,Male,70,Month-to-month,DSL,72.68,5087.6,No
+C01683,Male,27,One year,Fiber optic,74.85,2020.95,No
+C01684,Female,59,Month-to-month,Fiber optic,74.58,4400.22,No
+C01685,Male,70,Month-to-month,Fiber optic,81.82,5727.4,Yes
+C01686,Female,40,Month-to-month,DSL,43.4,1736.0,Yes
+C01687,Male,70,One year,DSL,52.37,3665.9,No
+C01688,Female,2,Month-to-month,DSL,76.64,153.28,No
+C01689,Female,56,One year,No,18.46,1033.76,No
+C01690,Male,1,Month-to-month,No,26.68,26.68,No
+C01691,Female,57,Month-to-month,DSL,64.56,3679.92,No
+C01692,Female,47,One year,DSL,57.2,2688.4,No
+C01693,Female,1,One year,DSL,62.32,62.32,No
+C01694,female ,3,Month-to-month,Fiber optic,93.65,280.95,Yes
+C01695,Male,16,One year,Fiber optic,73.48,1175.68,No
+C01696,Male,10,Month-to-month,DSL,77.74,777.4,Yes
+C01697,Male,65,Month-to-month,Fiber optic,108.29,7038.85,No
+C01698,Female,23,Month-to-month,DSL,66.92,1539.16,No
+C01699,Female,22,Month-to-month,Fiber optic,94.13,2070.86,Yes
+C01700,Female,16,Month-to-month,Fiber optic,92.14,1474.24,No
+C01701,Male,18,Month-to-month,Fiber optic,104.79,1886.22,No
+C01702,Female,43,Month-to-month,Fiber optic,108.03,4645.29,Yes
+C01703,Male,71,Month-to-month,DSL,75.42,5354.82,Yes
+C01704,female ,57,Month-to-month,Fiber optic,75.45,4300.65,No
+C01705,Male,44,Month-to-month,No,18.59,817.96,Yes
+C01706,Female,13,Two year,No,22.27,289.51,No
+C01707,Female,56,Two year,Fiber optic,92.78,5195.68,Yes
+C01708,Female,61,Month-to-month,Fiber optic,98.03,5979.83,No
+C01709,Female,18,Month-to-month,DSL,56.53,1017.54,Yes
+C01710,Male,60,Month-to-month,DSL,69.31,4158.6,No
+C01711,Male,39,Month-to-month,No,25.25,984.75,Yes
+C01712,Female,51,One year,Fiber optic,77.33,3943.83,No
+C01713,Female,30,Month-to-month,Fiber optic,106.74,3202.2,No
+C01714,Male,24,Month-to-month,DSL,68.71,1649.04,Yes
+C01715,Male,40,Two year,No,27.08,1083.2,No
+C01716,Female,6,Month-to-month,Fiber optic,87.77,526.62,Yes
+C01717,Female,20,Two year,Fiber optic,77.31,1546.2,No
+C01718,Male,39,Month-to-month,DSL,64.0,2496.0,Yes
+C01719,Female,49,Month-to-month,Fiber optic,109.45,5363.05,Yes
+C01720,Female,21,One year,DSL,64.84,1361.64,No
+C01721,Female,22,Month-to-month,No,19.82,436.04,No
+C01722,Male,20,Month-to-month,No,18.51,370.2,Yes
+C01723,Male,33,Month-to-month,Fiber optic,105.62,3485.46,Yes
+C01724,Male,16,One year,DSL,77.23,1235.68,No
+C01725,Male,8,One year,Fiber optic,109.3,874.4,Yes
+C01726,Female,15,Two year,Fiber optic,83.93,1258.95,No
+C01727,Female,12,Month-to-month,No,24.15,289.8,No
+C01728,Female,47,One year,DSL,41.83,1966.01,Yes
+C01729,Female,2,One year,Fiber optic,87.14,174.28,Yes
+C01730,Male,30,Month-to-month,No,19.25,577.5,No
+C01731,Female,47,Month-to-month,No,22.58,1061.26,No
+C01732,Male,44,Month-to-month,No,21.79,958.76,Yes
+C01733,Male,32,Month-to-month,Fiber optic,72.45,2318.4,No
+C01734,Male,8,Two year,Fiber optic,101.5,812.0,No
+C01735,Female,69,Month-to-month,DSL,50.13,3458.97,No
+C01736,Female,17,Month-to-month,DSL,75.86,1289.62,No
+C01737,Female,71,Two year,DSL,52.93,3758.03,No
+C01738,Male,29,Month-to-month,No,26.82,777.78,No
+C01739,Female,23,Month-to-month,Fiber optic,88.48,,No
+C01740,Male,20,Two year,Fiber optic,100.08,2001.6,No
+C01741,Female,67,Two year,DSL,76.39,5118.13,No
+C01742,Female,55,Month-to-month,Fiber optic,84.86,4667.3,No
+C01743,Female,12,Month-to-month,Fiber optic,90.67,1088.04,No
+C01744,Male,27,Two year,Fiber optic,109.16,2947.32,No
+C01745,Male,39,Month-to-month,No,19.38,755.82,No
+C01746,Female,37,One year,DSL,73.55,2721.35,No
+C01747,Female,35,Month-to-month,DSL,76.98,2694.3,No
+C01748,Female,1,One year,DSL,69.39,69.39,No
+C01749,Male,28,One year,No,21.59,604.52,No
+C01750,Female,5,One year,No,22.18,110.9,No
+C01751,Male,7,One year,Fiber optic,101.72,712.04,No
+C01752,Male,9,Month-to-month,DSL,79.63,716.67,No
+C01753,Female,5,Month-to-month,No,23.31,116.55,Yes
+C01754,Male,69,Two year,No,19.62,1353.78,No
+C01755,Female,1,Month-to-month,DSL,62.29,62.29,No
+C01756,Female,5,One year,Fiber optic,98.02,490.1,No
+C01757,Male,32,One year,Fiber optic,71.45,2286.4,No
+C01758,Male,44,One year,Fiber optic,95.89,4219.16,Yes
+C01759,Female,11,Two year,Fiber optic,75.87,834.57,Yes
+C01760,Female,41,One year,Fiber optic,76.05,3118.05,No
+C01761,Male,12,One year,DSL,45.9,550.8,No
+C01762,Female,48,One year,Fiber optic,78.04,3745.92,Yes
+C01763,Male,23,Two year,No,20.36,468.28,No
+C01764,Female,10,Month-to-month,DSL,66.74,667.4,Yes
+C01765,Female,49,Month-to-month,No,21.31,1044.19,No
+C01766,Female,42,Two year,No,21.71,911.82,No
+C01767,Female,64,One year,Fiber optic,102.28,6545.92,Yes
+C01768,Female,1,Month-to-month,DSL,77.47,77.47,Yes
+C01769,male ,18,Month-to-month,Fiber optic,107.6,1936.8,No
+C01770,Female,35,Two year,Fiber optic,84.72,2965.2,No
+C01771,Female,33,One year,DSL,49.91,1647.03,No
+C01772,male ,27,Two year,DSL,62.66,1691.82,No
+C01773,Female,15,One year,DSL,54.25,813.75,No
+C01774,Female,35,Two year,Fiber optic,78.36,2742.6,No
+C01775,Male,63,Two year,Fiber optic,89.89,5663.07,No
+C01776,Female,43,Month-to-month,No,22.45,965.35,No
+C01777,Female,24,Month-to-month,DSL,76.44,1834.56,Yes
+C01778,Male,68,Two year,Fiber optic,107.1,7282.8,No
+C01779,female ,22,Month-to-month,DSL,47.45,1043.9,No
+C01780,Male,15,Month-to-month,DSL,55.92,838.8,No
+C01781,Male,25,Month-to-month,Fiber optic,83.83,2095.75,Yes
+C01782,Male,62,Month-to-month,DSL,68.77,4263.74,Yes
+C01783,male ,19,Month-to-month,DSL,57.71,1096.49,Yes
+C01784,Female,60,Month-to-month,DSL,71.27,4276.2,Yes
+C01785,Female,4,Month-to-month,DSL,41.96,167.84,Yes
+C01786,Female,64,Month-to-month,No,18.39,1176.96,Yes
+C01787,Female,70,One year,Fiber optic,108.51,7595.7,No
+C01788,Female,55,Two year,No,20.58,1131.9,No
+C01789,Male,26,Month-to-month,No,27.82,723.32,Yes
+C01790,Male,37,One year,Fiber optic,76.16,2817.92,No
+C01791,Male,51,Two year,Fiber optic,77.32,3943.32,No
+C01792,Female,61,Month-to-month,No,19.15,1168.15,Yes
+C01793,Female,0,Two year,DSL,74.27,,No
+C01794,Male,9,Two year,Fiber optic,85.41,768.69,No
+C01795,Male,46,One year,Fiber optic,82.55,3797.3,No
+C01796,Female,8,Two year,Fiber optic,87.12,696.96,No
+C01797,Female,72,Month-to-month,No,23.92,1722.24,Yes
+C01798,Male,61,Month-to-month,No,19.69,1201.09,No
+C01799,Female,12,One year,Fiber optic,96.47,1157.64,No
+C01800,Male,59,One year,DSL,56.24,3318.16,No
+C01801,Male,29,Two year,Fiber optic,94.08,2728.32,No
+C01802,Female,67,Month-to-month,DSL,61.79,4139.93,No
+C01803,Male,48,One year,Fiber optic,77.54,3721.92,No
+C01804,Female,20,Month-to-month,Fiber optic,72.77,1455.4,No
+C01805,Female,36,Month-to-month,DSL,40.05,1441.8,No
+C01806,Male,63,One year,Fiber optic,92.9,5852.7,No
+C01807,Male,4,Month-to-month,Fiber optic,83.23,332.92,Yes
+C01808,Female,34,One year,DSL,78.52,2669.68,No
+C01809,Male,28,One year,Fiber optic,71.98,2015.44,Yes
+C01810,Female,52,Month-to-month,DSL,49.39,2568.28,Yes
+C01811,Female,36,Month-to-month,Fiber optic,87.38,3145.68,Yes
+C01812,Male,32,Month-to-month,DSL,52.21,1670.72,No
+C01813,Male,33,Month-to-month,Fiber optic,88.04,2905.32,No
+C01814,Female,42,Month-to-month,DSL,68.92,2894.64,Yes
+C01815,Male,1,Month-to-month,No,18.61,18.61,Yes
+C01816,Male,66,Month-to-month,Fiber optic,81.48,5377.68,Yes
+C01817,Male,31,Month-to-month,Fiber optic,82.07,2544.17,Yes
+C01818,Female,18,Two year,No,25.79,464.22,No
+C01819,Male,67,Two year,DSL,53.23,3566.41,No
+C01820,Female,10,Month-to-month,No,20.61,206.1,Yes
+C01821,Male,28,Month-to-month,Fiber optic,78.91,2209.48,No
+C01822,male ,17,Month-to-month,Fiber optic,79.95,1359.15,Yes
+C01823,Male,57,Month-to-month,DSL,69.66,3970.62,No
+C01824,Male,40,Two year,DSL,62.76,2510.4,No
+C01825,Female,62,One year,Fiber optic,81.44,5049.28,Yes
+C01826,Male,46,Month-to-month,No,24.1,1108.6,Yes
+C01827,Male,20,Month-to-month,Fiber optic,75.34,1506.8,Yes
+C01828,Male,13,One year,Fiber optic,105.11,1366.43,No
+C01829,Female,54,Month-to-month,DSL,72.63,3922.02,No
+C01830,Female,7,Month-to-month,Fiber optic,95.67,669.69,No
+C01831,Male,3,Month-to-month,Fiber optic,98.67,296.01,Yes
+C01832,Female,2,Two year,Fiber optic,98.71,197.42,Yes
+C01833,Female,52,Two year,No,22.63,1176.76,No
+C01834,Female,41,One year,No,26.32,1079.12,No
+C01835,Male,69,Month-to-month,Fiber optic,104.9,7238.1,No
+C01836,Female,5,Month-to-month,No,21.85,109.25,No
+C01837,Male,18,One year,No,22.51,405.18,No
+C01838,Female,6,Month-to-month,Fiber optic,88.32,529.92,Yes
+C01839,Female,6,One year,DSL,75.95,455.7,Yes
+C01840,Female,28,Two year,DSL,63.51,1778.28,No
+C01841,Male,14,Two year,DSL,45.68,639.52,No
+C01842,Female,2,Month-to-month,Fiber optic,81.57,163.14,Yes
+C01843,Female,24,One year,No,23.4,561.6,No
+C01844,female ,2,Two year,Fiber optic,103.62,207.24,No
+C01845,Male,47,Month-to-month,DSL,60.3,2834.1,No
+C01846,Female,32,Month-to-month,DSL,55.89,1788.48,Yes
+C01847,Female,57,Month-to-month,No,19.6,1117.2,Yes
+C01848,Male,69,Month-to-month,Fiber optic,102.38,7064.22,No
+C01849,Female,41,Month-to-month,No,20.18,827.38,Yes
+C01850,Female,19,Month-to-month,DSL,64.9,1233.1,No
+C01851,Male,33,Month-to-month,DSL,66.75,2202.75,Yes
+C01852,Male,5,One year,Fiber optic,92.96,464.8,No
+C01853,Male,22,Month-to-month,DSL,51.84,1140.48,No
+C01854,Female,68,Month-to-month,DSL,75.75,5151.0,No
+C01855,Female,39,Month-to-month,No,24.74,964.86,Yes
+C01856,Female,31,Month-to-month,No,27.6,855.6,No
+C01857,Female,15,One year,DSL,48.71,730.65,No
+C01858,Male,24,Month-to-month,Fiber optic,82.23,1973.52,No
+C01859,Female,65,Month-to-month,No,26.66,1732.9,Yes
+C01860,Male,35,One year,DSL,66.07,2312.45,No
+C01861,Male,54,Two year,Fiber optic,99.5,5373.0,Yes
+C01862,Female,24,Month-to-month,DSL,43.85,1052.4,Yes
+C01863,Male,30,Month-to-month,DSL,54.21,1626.3,No
+C01864,Male,7,One year,Fiber optic,85.92,601.44,No
+C01865,Male,71,Month-to-month,No,24.09,1710.39,No
+C01866,Female,10,Month-to-month,DSL,75.33,753.3,No
+C01867,Male,31,Month-to-month,Fiber optic,82.19,2547.89,Yes
+C01868,Male,19,Month-to-month,Fiber optic,91.62,1740.78,Yes
+C01869,Female,2,Month-to-month,Fiber optic,105.83,211.66,Yes
+C01870,Female,68,Month-to-month,DSL,72.53,4932.04,Yes
+C01871,Female,64,Month-to-month,DSL,63.74,4079.36,No
+C01872,Female,2,Month-to-month,No,21.91,43.82,Yes
+C01873,Male,45,One year,DSL,52.95,2382.75,No
+C01874,Male,34,Month-to-month,DSL,40.36,1372.24,Yes
+C01875,Female,18,One year,DSL,63.61,1144.98,Yes
+C01876,Female,70,One year,DSL,67.44,4720.8,No
+C01877,Female,65,Month-to-month,Fiber optic,94.33,6131.45,Yes
+C01878,Male,26,One year,Fiber optic,93.26,2424.76,No
+C01879,Male,21,Month-to-month,DSL,55.78,1171.38,No
+C01880,Female,58,Month-to-month,Fiber optic,86.01,4988.58,Yes
+C01881,Male,66,Month-to-month,Fiber optic,78.86,5204.76,No
+C01882,Female,69,Month-to-month,DSL,69.48,4794.12,No
+C01883,Female,1,Two year,Fiber optic,108.41,108.41,Yes
+C01884,Female,51,One year,Fiber optic,105.54,5382.54,No
+C01885,Female,33,Month-to-month,DSL,57.53,1898.49,No
+C01886,Male,61,Month-to-month,No,23.31,1421.91,Yes
+C01887,Female,26,One year,Fiber optic,105.54,2744.04,No
+C01888,Female,5,One year,Fiber optic,80.97,404.85,No
+C01889,Female,48,Two year,Fiber optic,101.12,4853.76,No
+C01890,Female,22,Two year,Fiber optic,104.2,2292.4,No
+C01891,Male,63,Month-to-month,Fiber optic,106.03,6679.89,No
+C01892,Male,12,Month-to-month,No,21.13,253.56,No
+C01893,Male,27,One year,Fiber optic,98.06,2647.62,Yes
+C01894,Female,8,Two year,No,25.79,206.32,No
+C01895,Female,68,One year,DSL,64.7,4399.6,No
+C01896,Female,39,One year,Fiber optic,103.67,4043.13,Yes
+C01897,Male,57,One year,Fiber optic,83.44,4756.08,Yes
+C01898,Female,34,Month-to-month,DSL,65.55,2228.7,Yes
+C01899,Male,59,Two year,Fiber optic,93.22,5499.98,No
+C01900,Male,65,Month-to-month,DSL,44.99,2924.35,Yes
+C01901,Male,23,One year,Fiber optic,71.5,1644.5,Yes
+C01902,Male,69,Month-to-month,DSL,73.09,5043.21,Yes
+C01903,Male,52,One year,Fiber optic,96.44,5014.88,No
+C01904,Female,13,One year,Fiber optic,97.42,1266.46,No
+C01905,Male,20,Month-to-month,DSL,77.29,1545.8,Yes
+C01906,Male,48,One year,DSL,78.87,3785.76,No
+C01907,Female,68,Month-to-month,DSL,49.12,3340.16,No
+C01908,Female,69,One year,DSL,51.62,3561.78,No
+C01909,Female,58,Two year,DSL,62.44,3621.52,No
+C01910,Female,66,One year,Fiber optic,90.73,5988.18,Yes
+C01911,Male,9,One year,No,24.39,219.51,No
+C01912,Male,67,Two year,Fiber optic,108.62,7277.54,No
+C01913,Male,20,One year,DSL,60.93,1218.6,No
+C01914,Male,55,Month-to-month,No,20.46,1125.3,No
+C01915,Male,1,Two year,No,24.57,24.57,No
+C01916,Female,6,Month-to-month,Fiber optic,75.91,455.46,Yes
+C01917,Female,40,Two year,DSL,40.83,1633.2,No
+C01918,Male,2,One year,DSL,63.03,126.06,Yes
+C01919,Female,39,Two year,Fiber optic,104.65,4081.35,No
+C01920,Male,64,Two year,DSL,53.11,3399.04,No
+C01921,Female,67,Two year,DSL,56.08,3757.36,No
+C01922,Female,30,Month-to-month,DSL,40.28,1208.4,Yes
+C01923,Female,37,One year,DSL,66.03,2443.11,No
+C01924,Male,14,Month-to-month,Fiber optic,81.61,1142.54,Yes
+C01925,Male,3,Month-to-month,No,25.66,,Yes
+C01926,Female,48,Month-to-month,No,24.83,1191.84,Yes
+C01927,Female,26,Month-to-month,Fiber optic,104.89,2727.14,No
+C01928,Female,71,Month-to-month,DSL,79.21,5623.91,Yes
+C01929,Female,13,Two year,Fiber optic,80.37,1044.81,No
+C01930,Male,52,Two year,DSL,59.81,3110.12,No
+C01931,Female,68,Month-to-month,DSL,64.55,4389.4,Yes
+C01932,Male,42,One year,DSL,45.43,1908.06,No
+C01933,Male,70,Month-to-month,No,25.58,1790.6,No
+C01934,Female,64,Two year,DSL,60.29,3858.56,No
+C01935,Male,29,Month-to-month,Fiber optic,81.36,2359.44,Yes
+C01936,Male,14,One year,No,24.37,341.18,No
+C01937,Male,21,Month-to-month,No,26.47,555.87,No
+C01938,Female,45,One year,DSL,50.74,2283.3,Yes
+C01939,Male,34,Two year,Fiber optic,78.6,2672.4,No
+C01940,Female,39,Month-to-month,Fiber optic,95.37,3719.43,No
+C01941,Female,32,Month-to-month,No,19.77,632.64,Yes
+C01942,Male,1,Month-to-month,Fiber optic,105.6,105.6,Yes
+C01943,Male,67,Month-to-month,Fiber optic,97.5,6532.5,Yes
+C01944,Male,4,Two year,Fiber optic,83.41,333.64,No
+C01945,Male,69,Month-to-month,DSL,58.59,4042.71,Yes
+C01946,Male,72,Two year,No,24.15,1738.8,No
+C01947,Female,11,Month-to-month,Fiber optic,91.62,1007.82,Yes
+C01948,Male,3,Month-to-month,No,25.1,75.3,Yes
+C01949,Female,21,Month-to-month,DSL,42.74,897.54,No
+C01950,female ,28,Two year,DSL,71.46,2000.88,No
+C01951,Male,27,Month-to-month,No,27.54,743.58,No
+C01952,Female,57,Month-to-month,DSL,47.21,2690.97,Yes
+C01953,Male,16,Month-to-month,DSL,58.62,937.92,No
+C01954,Female,45,Month-to-month,DSL,55.29,2488.05,Yes
+C01955,Female,11,Month-to-month,Fiber optic,87.19,959.09,No
+C01956,Female,65,One year,DSL,58.54,3805.1,No
+C01957,Male,65,Month-to-month,DSL,66.29,4308.85,No
+C01958,Male,72,One year,Fiber optic,87.49,6299.28,No
+C01959,Female,16,Two year,No,20.79,332.64,No
+C01960,Male,20,Month-to-month,Fiber optic,92.96,1859.2,Yes
+C01961,Male,25,Two year,DSL,77.55,1938.75,No
+C01962,Female,0,One year,Fiber optic,70.73,,Yes
+C01963,Female,0,One year,Fiber optic,90.84,,Yes
+C01964,Male,2,Two year,DSL,43.69,87.38,No
+C01965,Male,58,Month-to-month,DSL,61.28,3554.24,No
+C01966,Female,43,Month-to-month,Fiber optic,109.56,4711.08,No
+C01967,Male,5,Month-to-month,Fiber optic,106.85,534.25,Yes
+C01968,Female,31,Two year,No,26.82,831.42,No
+C01969,Male,18,Month-to-month,DSL,52.36,942.48,Yes
+C01970,Female,30,Month-to-month,Fiber optic,86.44,2593.2,No
+C01971,Male,51,One year,Fiber optic,75.93,3872.43,Yes
+C01972,Female,69,One year,No,19.38,1337.22,No
+C01973,Male,50,Month-to-month,Fiber optic,91.24,4562.0,Yes
+C01974,male ,45,Two year,DSL,52.46,2360.7,No
+C01975,Female,12,Month-to-month,No,25.01,300.12,Yes
+C01976,Female,41,One year,Fiber optic,70.72,2899.52,Yes
+C01977,Male,33,Month-to-month,Fiber optic,70.94,2341.02,No
+C01978,Male,22,Two year,Fiber optic,106.16,2335.52,No
+C01979,Female,33,One year,No,25.35,836.55,No
+C01980,Female,39,One year,DSL,79.14,3086.46,No
+C01981,Female,11,Month-to-month,Fiber optic,70.27,772.97,No
+C01982,Female,30,Month-to-month,Fiber optic,108.44,3253.2,No
+C01983,Female,16,One year,No,22.53,360.48,Yes
+C01984,Female,44,Month-to-month,No,26.56,1168.64,Yes
+C01985,Male,69,Month-to-month,Fiber optic,104.25,7193.25,No
+C01986,Female,46,One year,Fiber optic,86.51,3979.46,No
+C01987,Female,40,Month-to-month,No,21.07,842.8,No
+C01988,Female,19,Two year,Fiber optic,101.63,1930.97,No
+C01989,Male,2,Two year,No,20.83,41.66,No
+C01990,Female,25,One year,DSL,45.87,1146.75,No
+C01991,Female,36,One year,DSL,72.25,2601.0,No
+C01992,Male,51,Two year,Fiber optic,100.97,5149.47,No
+C01993,Female,39,Two year,Fiber optic,99.99,3899.61,No
+C01994,Female,67,One year,Fiber optic,102.95,6897.65,No
+C01995,Male,20,Month-to-month,Fiber optic,97.95,1959.0,No
+C01996,Female,4,Two year,No,22.75,91.0,Yes
+C01997,Male,59,One year,DSL,41.82,2467.38,No
+C01998,Female,6,Two year,DSL,63.27,379.62,No
+C01999,Female,15,Two year,Fiber optic,108.33,1624.95,No
+C02000,Female,56,One year,DSL,45.5,2548.0,No
+C00851,Female,23,One year,Fiber optic,99.65,2291.95,No
+C00217,Male,7,One year,DSL,43.31,303.17,No
+C00874,Female,1,Month-to-month,DSL,45.21,45.21,No
+C00057,Female,58,Two year,DSL,69.35,4022.3,No
+C01132,Male,71,Month-to-month,Fiber optic,83.62,5937.02,No
+C01414,Female,10,Month-to-month,No,19.92,199.2,Yes
+C01049,Female,58,Month-to-month,Fiber optic,87.54,5077.32,No
+C00228,Female,0,Month-to-month,No,26.04,,Yes
+C01596,Male,49,Month-to-month,DSL,74.21,3636.29,Yes
+C01261,Male,5,One year,DSL,53.65,268.25,No
+C00963,Female,15,One year,Fiber optic,104.48,1567.2,No
+C01999,Female,15,Two year,Fiber optic,108.33,1624.95,No
+C01710,Male,60,Month-to-month,DSL,69.31,4158.6,No
+C00317,Female,60,One year,Fiber optic,81.02,4861.2,No
+C00266,Female,46,Two year,No,23.68,1089.28,No
+C01831,Male,3,Month-to-month,Fiber optic,98.67,296.01,Yes
+C00416,Female,1,Month-to-month,DSL,43.61,43.61,No
+C01387,Male,54,Month-to-month,No,19.95,1077.3,No
+C01221,Female,71,Month-to-month,DSL,52.88,3754.48,Yes
+C01801,Male,29,Two year,Fiber optic,94.08,2728.32,No
+C01553,Male,69,Month-to-month,DSL,70.05,4833.45,No
+C01205,Male,29,Month-to-month,DSL,46.67,1353.43,No
+C01298,Female,45,Month-to-month,Fiber optic,105.2,4734.0,No
+C00787,Male,1,Month-to-month,Fiber optic,77.69,77.69,No
+C00515,Female,56,Two year,DSL,76.2,4267.2,No
